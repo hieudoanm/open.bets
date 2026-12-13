@@ -106,7 +106,7 @@ export const ImportExport: FC<ImportExportProps> = ({
           aria-label="Export squad as CSV"
           onClick={() => handleExportCsv('all')}
           disabled={players.length === 0}
-          className="btn btn-outline btn-xs flex-1">
+          className="btn btn-ghost btn-xs flex-1">
           <FiDownload className="size-3" />
           Export CSV
         </button>
@@ -114,7 +114,7 @@ export const ImportExport: FC<ImportExportProps> = ({
           type="button"
           aria-label="Import squad from CSV"
           onClick={() => csvInputRef.current?.click()}
-          className="btn btn-outline btn-xs flex-1">
+          className="btn btn-ghost btn-xs flex-1">
           <FiUpload className="size-3" />
           Import CSV
         </button>
@@ -125,7 +125,7 @@ export const ImportExport: FC<ImportExportProps> = ({
           aria-label="Export squad as JSON"
           onClick={() => handleExportJson('all')}
           disabled={players.length === 0}
-          className="btn btn-outline btn-xs flex-1">
+          className="btn btn-ghost btn-xs flex-1">
           <FiDownload className="size-3" />
           Export JSON
         </button>
@@ -133,7 +133,7 @@ export const ImportExport: FC<ImportExportProps> = ({
           type="button"
           aria-label="Import squad from JSON"
           onClick={() => jsonInputRef.current?.click()}
-          className="btn btn-outline btn-xs flex-1">
+          className="btn btn-ghost btn-xs flex-1">
           <FiUpload className="size-3" />
           Import JSON
         </button>

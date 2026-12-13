@@ -53,7 +53,7 @@ export const Presentation: FC<PresentationProps> = ({ squad, pitchRef }) => {
           aria-label="Export lineup as PNG"
           onClick={() => void handleExportPng()}
           disabled={squad.players.length === 0}
-          className="btn btn-outline btn-xs flex-1">
+          className="btn btn-ghost btn-xs flex-1">
           <FiImage className="size-3" />
           Export PNG
         </button>
@@ -61,7 +61,7 @@ export const Presentation: FC<PresentationProps> = ({ squad, pitchRef }) => {
           type="button"
           aria-label="Print lineup"
           onClick={() => window.print()}
-          className="btn btn-outline btn-xs flex-1">
+          className="btn btn-ghost btn-xs flex-1">
           <FiPrinter className="size-3" />
           Print
         </button>
@@ -71,7 +71,7 @@ export const Presentation: FC<PresentationProps> = ({ squad, pitchRef }) => {
         aria-label="Copy link"
         onClick={() => void handleCopyLink('squad')}
         disabled={squad.players.length === 0}
-        className="btn btn-outline btn-xs w-full">
+        className="btn btn-ghost btn-xs w-full">
         <FiCopy className="size-3" />
         Copy link
       </button>
@@ -80,7 +80,7 @@ export const Presentation: FC<PresentationProps> = ({ squad, pitchRef }) => {
         aria-label="Copy lineup link"
         onClick={() => void handleCopyLink('lineup')}
         disabled={squad.players.length === 0}
-        className="btn btn-outline btn-xs w-full">
+        className="btn btn-ghost btn-xs w-full">
         <FiCopy className="size-3" />
         Copy lineup link
       </button>

@@ -57,7 +57,7 @@ export const TeamSheet: FC<TeamSheetProps> = ({
         aria-label="Print team sheet"
         onClick={onPrint}
         disabled={squad.players.length === 0}
-        className="btn btn-outline btn-xs w-full">
+        className="btn btn-ghost btn-xs w-full">
         <FiPrinter className="size-3" />
         Print team sheet
       </button>

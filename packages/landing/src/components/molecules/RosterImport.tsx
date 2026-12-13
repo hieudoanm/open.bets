@@ -51,7 +51,7 @@ export const RosterImport: FC<RosterImportProps> = ({ onImport }) => {
           aria-label="Import roster"
           onClick={handleImport}
           disabled={text.trim() === ''}
-          className="btn btn-outline btn-xs">
+          className="btn btn-ghost btn-xs">
           <FiUpload className="size-3" />
           Import roster
         </button>

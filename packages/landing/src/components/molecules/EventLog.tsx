@@ -80,14 +80,14 @@ export const EventLog: FC<EventLogProps> = ({
           type="button"
           aria-label="Record yellow card"
           onClick={() => onAddCard('yellow')}
-          className="btn btn-outline btn-xs">
+          className="btn btn-ghost btn-xs">
           Yellow
         </button>
         <button
           type="button"
           aria-label="Record red card"
           onClick={() => onAddCard('red')}
-          className="btn btn-outline btn-error btn-xs">
+          className="btn btn-ghost btn-error btn-xs">
           Red
         </button>
       </div>

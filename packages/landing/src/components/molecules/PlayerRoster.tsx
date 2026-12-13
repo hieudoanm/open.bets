@@ -194,7 +194,7 @@ export const PlayerRoster: FC<PlayerRosterProps> = ({
               aria-label="Load example squad"
               onClick={onLoadExample}
               disabled={exampleStatus === 'loading'}
-              className="btn btn-outline btn-xs">
+              className="btn btn-ghost btn-xs">
               {exampleStatus === 'loading' ? 'Loading…' : 'Load'}
             </button>
           </div>

@@ -244,7 +244,7 @@ export default function BlogList({ posts }: BlogListProps) {
           <button
             onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
             disabled={safePage === 1}
-            className="btn btn-outline btn-sm">
+            className="btn btn-ghost btn-sm">
             ← Previous
           </button>
           <span className="text-base-content/60 mx-4 text-sm">
@@ -253,7 +253,7 @@ export default function BlogList({ posts }: BlogListProps) {
           <button
             onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
             disabled={safePage === totalPages}
-            className="btn btn-outline btn-sm">
+            className="btn btn-ghost btn-sm">
             Next →
           </button>
         </div>

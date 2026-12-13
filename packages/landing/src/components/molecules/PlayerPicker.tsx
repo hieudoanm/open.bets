@@ -115,7 +115,7 @@ export const PlayerPicker: FC<PlayerPickerProps> = ({
             type="button"
             aria-label="Swap players"
             onClick={performSwap}
-            className="btn btn-outline btn-xs">
+            className="btn btn-ghost btn-xs">
             <FiRepeat className="size-3" />
             Swap
           </button>
@@ -144,7 +144,7 @@ export const PlayerPicker: FC<PlayerPickerProps> = ({
                   type="button"
                   aria-label={`Bring on ${player.name}`}
                   onClick={() => onSubstitute(slot.id, player.id)}
-                  className="btn btn-outline btn-xs">
+                  className="btn btn-ghost btn-xs">
                   <FiArrowUpRight className="size-3" />
                   Bring on
                 </button>
