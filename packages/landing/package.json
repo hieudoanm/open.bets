@@ -40,7 +40,8 @@
     "prestart": "kill-port 3000",
     "start": "serve out -l 3000",
     "test:e2e": "pnpm build && playwright test",
-    "test:e2e:ui": "playwright test --ui"
+    "test:e2e:ui": "playwright test --ui",
+    "e2e:screenshots": "node e2e/screenshots.mjs"
   },
   "dependencies": {
     "@tailwindcss/typography": "0.5.20",
