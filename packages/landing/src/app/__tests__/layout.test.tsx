@@ -22,7 +22,7 @@ describe('RootLayout', () => {
     );
     expect(document.documentElement).toHaveAttribute(
       'data-theme',
-      'soccers-dark'
+      'soccers-light'
     );
   });
 });
