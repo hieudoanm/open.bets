@@ -41,15 +41,15 @@
   "packageManager": "pnpm@12.29.0",
   "type": "module",
   "devDependencies": {
-    "@prisma/cli-engine": "0.12.2",
-    "@prisma/orm-sqlite": "8.0.0-rc.28",
+    "@prisma/cli-engine": "0.12.4",
+    "@prisma/orm-sqlite": "8.0.0-rc.29",
     "@resvg/resvg-js": "2.6.2",
     "@types/node": "26.6.12",
     "dbml-to-svg": "1.0.0",
     "dotenv": "18.0.10",
     "kill-port": "2.0.1",
     "prettier": "3.10.3",
-    "prisma": "8.0.0-rc.43",
+    "prisma": "8.0.0-rc.45",
     "typescript": "7.0.2"
   }
 }
