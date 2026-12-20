@@ -12,7 +12,7 @@ open-bets-data = "open_bets_data.cli:main"
 [dependency-groups]
 dev = [
     "mypy>=1.18,<2",
-    "pytest>=8.4,<9",
+    "pytest>=8.4,<10",
     "ruff>=0.14,<0.15",
 ]
 
