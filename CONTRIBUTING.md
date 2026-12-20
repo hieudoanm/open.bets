@@ -12,8 +12,8 @@ cd open.bets
 pnpm install
 ```
 
-Requires Node.js 26 (`.nvmrc`) and pnpm 12; the workspace is driven by
-Turborepo.
+Requires Node.js 26 (`.nvmrc`), pnpm 12, Python 3.12+ and uv; the workspace
+is driven by Turborepo.
 
 ## Checks
 
@@ -29,9 +29,10 @@ pnpm build
 ## Conventions
 
 - Work happens inside `packages/*`; read the package's `AGENTS.md` first.
-- Scripts are TypeScript run natively by Node — do not add a transpile step.
-- Never edit generated artefacts (`contract.json`, `schema/schema.*`, sportsbook
-  JSON, `export/`, `dev.db`); change the source and regenerate.
+- Landing scripts are TypeScript run natively by Node — do not add a
+  transpile step. `packages/data` is Python and uses uv.
+- Never edit generated artefacts (sportsbook JSON and
+  `packages/data/out/premier-league.sqlite`); change the source and regenerate.
 - Commit messages must follow conventional commits (commitlint enforced).
 
 ## Sportsbook data
@@ -46,13 +47,14 @@ The script discovers the current `E0.csv` link from
 `football-data.co.uk/englandm.php` and writes compact JSON consumed by the
 static interface.
 
-## Historical data imports
+## Historical Premier League database
 
-Importers live in `packages/data/scripts/` and are idempotent — safe to
-re-run:
+The Python ingester in `packages/data` downloads every Premier League CSV linked
+from `football-data.co.uk/englandm.php` and atomically rebuilds SQLite:
 
 ```bash
-pnpm --filter @open-bets/data import:football-data   # football-data.co.uk CSVs
-pnpm --filter @open-bets/data import:statsbomb       # StatsBomb open data (~1.3 GB stream)
-pnpm --filter @open-bets/data export:csv             # dump tables to export/
+pnpm --filter @open-bets/data ingest   # all 34 seasons
+pnpm --filter @open-bets/data inspect  # coverage and table counts
 ```
+
+The generated database is gitignored and reproducible from source.

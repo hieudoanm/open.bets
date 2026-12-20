@@ -16,7 +16,7 @@ Delivery roadmap
 | 02  | [`02-features.md`](02-features.md)                       | User-visible behaviour                            |
 | 03  | [`03-user-stories.md`](03-user-stories.md)               | User goals and acceptance scenarios               |
 | 04  | [`04-architecture.md`](04-architecture.md)               | Package boundaries, data platform, site structure |
-| 05  | [`05-data-model.md`](05-data-model.md)                   | Sportsbook JSON, Prisma schema and data pipelines |
+| 05  | [`05-data-model.md`](05-data-model.md)                   | Sportsbook JSON, SQLite schema and data pipelines |
 | 06  | [`06-api-specification.md`](06-api-specification.md)     | Package scripts, site routes                      |
 | 07  | [`07-ui-ux-design.md`](07-ui-ux-design.md)               | Site UX: sportsbook, archive and safety notices   |
 | 08  | [`08-tech-stack.md`](08-tech-stack.md)                   | Allowed technologies and dependency policy        |
@@ -45,7 +45,7 @@ analysis archive inherited from the original Soccers project.
 | Football data fan | Browse results, odds and team form       | `/` sportsbook                  |
 | Market analyst    | Understand prices and bookmaker margin   | odds movement + overround       |
 | Software learner  | Study an open sportsbook-style interface | readable components and tests   |
-| Researcher        | Query the historical match database      | `packages/data` (SQLite/Prisma) |
+| Researcher        | Query the historical match database      | `packages/data` (Python/SQLite) |
 
 ## 3. Scope and priorities
 
@@ -78,11 +78,11 @@ See [`01-requirements.md`](01-requirements.md).
 
 ## 6. Application surface
 
-| Surface            | Purpose                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| `packages/landing` | Static sportsbook plus archived blog, tournaments and fantasy routes  |
-| `packages/data`    | Prisma 8 contract, SQLite db, importers, schema diagrams, CSV exports |
-| `assets/`          | open.bets branding/images                                             |
+| Surface            | Purpose                                                              |
+| ------------------ | -------------------------------------------------------------------- |
+| `packages/landing` | Static sportsbook plus archived blog, tournaments and fantasy routes |
+| `packages/data`    | Python/uv ingester, 34-season SQLite output, raw row preservation    |
+| `assets/`          | open.bets branding/images                                            |
 
 ## 7. Technical architecture
 
@@ -91,8 +91,9 @@ See [`04-architecture.md`](04-architecture.md).
 ## 8. Current implementation status
 
 The open.bets sportsbook is implemented with generated Premier League data
-from football-data.co.uk. The archived data platform, tournament browsers,
-fantasy builder and analysis blog remain available.
+from football-data.co.uk. The Python/uv pipeline builds a 34-season SQLite
+database; tournament browsers, fantasy builder and analysis blog remain
+available as archive/experimental surfaces.
 
 ## 9. Non-functional requirements
 

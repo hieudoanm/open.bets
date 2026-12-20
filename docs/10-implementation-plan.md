@@ -2,12 +2,12 @@
 
 Delivered phases:
 
-1. **Data platform** — Prisma 8 contract, SQLite schema, importers, exports,
-   diagrams.
+1. **Data platform** — Python/uv Premier League ingestion into reproducible
+   SQLite with typed and raw storage lanes.
 2. **Site shell** — Next.js landing + shared molecules.
 3. **Tournaments** — competition browser, squads, brackets.
 4. **Fantasy** — squad builder.
-5. **Blog** — posts + `.mars` notebooks + series.
+5. **Blog** — generated corner-analytics posts + series navigation.
 6. **open.bets sportsbook** — Premier League ingestion, bet365-style coupon,
    statistics, table, market summaries and demo bet slip.
 

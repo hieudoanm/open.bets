@@ -9,11 +9,10 @@
 
 ## Package scripts (`@open-bets/data`)
 
-- `contract:emit` — Prisma contract → `contract.json`/`contract.d.ts`.
-- `dbml` — schema → DBML diagrams (SVG/PNG).
-- `import:football-data`, `import:statsbomb` — ingest sources.
-- `export:csv` — SQLite → CSV exports.
-- `sizes` — database size report.
+- `ingest` — discover/download every Premier League CSV and atomically rebuild
+  `out/premier-league.sqlite`; `--seasons 2627,2526` limits development runs.
+- `inspect` — print table counts, database size, metadata and season coverage.
+- `test`/`lint` — pytest and Ruff through uv.
 
 ## Site routes
 

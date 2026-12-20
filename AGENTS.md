@@ -7,14 +7,14 @@
 
 ## Stack
 
-| Area       | Choice                                              |
-| ---------- | --------------------------------------------------- |
-| Runtime    | Node 26.15.1 (`.nvmrc`), pnpm 12.30.1               |
-| Monorepo   | pnpm workspaces + Turborepo                         |
-| Data layer | Prisma 8 (`@prisma/orm-sqlite`), SQLite             |
-| Scripts    | TypeScript run natively by Node (no transpile step) |
-| Formatting | Prettier + `prisma contract format`                 |
-| Git hooks  | Husky + lint-staged + commitlint                    |
+| Area       | Choice                                                   |
+| ---------- | -------------------------------------------------------- |
+| Runtime    | Node 26.15.1 (`.nvmrc`), pnpm 12.30.1                    |
+| Data       | Python 3.12+, uv, SQLite via the Python standard library |
+| Monorepo   | pnpm workspaces + Turborepo                              |
+| Scripts    | TypeScript run natively by Node in the landing package   |
+| Formatting | Prettier for web files, Ruff for Python                  |
+| Git hooks  | Husky + lint-staged + commitlint                         |
 
 ## Commands
 
@@ -22,19 +22,18 @@ Run from the repository root unless noted.
 
 ```bash
 pnpm install          # install workspace dependencies
-pnpm typecheck        # turbo run typecheck (tsc --noEmit per package)
-pnpm lint             # turbo run lint (prettier --check)
+pnpm typecheck        # turbo run typecheck
+pnpm lint             # turbo run lint
 pnpm test             # turbo run test
-pnpm build            # turbo run build (contract emit + dbml/svg/png in data)
+pnpm build            # turbo run build
 pnpm format           # turbo run format (writes)
 
 # packages/data specifics (see packages/data/AGENTS.md)
-pnpm --filter @open-bets/data contract:emit
-pnpm --filter @open-bets/data dbml
-pnpm --filter @open-bets/data import:football-data
-pnpm --filter @open-bets/data import:statsbomb
-pnpm --filter @open-bets/data export:csv
-pnpm --filter @open-bets/data sizes
+pnpm --filter @open-bets/data ingest
+pnpm --filter @open-bets/data inspect
+pnpm --filter @open-bets/data test
+
+# packages/landing data snapshot
 pnpm --filter @open-bets/landing data:premier-league
 ```
 
@@ -42,7 +41,7 @@ pnpm --filter @open-bets/landing data:premier-league
 
 | Path                | Contents                                                                                   |
 | ------------------- | ------------------------------------------------------------------------------------------ |
-| `packages/data`     | Prisma 8 contract, SQLite db, importers, schema diagrams, CSV exports                      |
+| `packages/data`     | Python + uv Premier League ingester and generated SQLite output                            |
 | `packages/landing`  | Next.js static sportsbook at `/`, plus archived blog, `/touraments`, and `/fantasy` routes |
 | `assets/`           | Static assets (images, branding)                                                           |
 | `.github/workflows` | CI (install → typecheck → lint → test → build)                                             |
@@ -50,15 +49,17 @@ pnpm --filter @open-bets/landing data:premier-league
 ## Conventions
 
 - **pnpm workspace + Turborepo monorepo.** Packages live in `packages/*`;
-  `packages/data` holds the football data platform (Prisma 8 + SQLite).
+  `packages/data` is Python/uv while `packages/landing` is TypeScript/Next.js.
 - **`pnpm typecheck`, `pnpm lint`, and `pnpm test` must pass before a change is
   done.**
 - **Keep diffs minimal.** Do not reformat files you did not change.
-
-- Scripts in `packages/*/scripts/` are TypeScript (`.ts`) executed directly by
-  Node — never add a transpile step.
-- Generated artefacts (`contract.json`, `contract.d.ts`, `schema/schema.*`,
-  `export/`, `dev.db`) are produced by scripts; edit sources, not outputs.
+- Scripts in `packages/landing/scripts/` are TypeScript (`.ts`) executed
+  directly by Node — never add a transpile step.
+- Python package commands run through uv. Do not add Node dependencies to
+  `packages/data`.
+- Generated artefacts (`premier-league.json` and
+  `packages/data/out/premier-league.sqlite`) are produced by scripts; edit
+  sources, not outputs.
 - Commit messages follow conventional commits (enforced by commitlint).
 
 ## Validation
@@ -66,5 +67,5 @@ pnpm --filter @open-bets/landing data:premier-league
 - [ ] Change is scoped; no unrelated formatting churn
 - [ ] Types are explicit; no `any` introduced
 - [ ] `pnpm typecheck`, `pnpm lint`, and `pnpm test` pass
-- [ ] `pnpm build` succeeds when contracts, scripts, or data shapes change
+- [ ] `pnpm build` succeeds when scripts or data shapes change
 - [ ] Docs updated when commands, structure, or data change

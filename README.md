@@ -24,30 +24,44 @@ public CSV files at [football-data.co.uk](https://football-data.co.uk/englandm.p
   goal difference and five-match form.
 - **Market notes** — outcome split, favourite strike rate, goal volume and
   average 1X2 overround.
-- **Open data pipeline** — refreshable generated JSON plus the deeper Prisma /
-  SQLite football data platform in `packages/data`.
+- **Open data pipeline** — refreshable generated JSON plus a Python/uv
+  ingester that builds a 34-season Premier League SQLite database.
 
 ## Data
 
-The app currently imports `E0.csv` for Premier League season **2026/2027** from:
+The repository has two Premier League data products:
 
-```text
-https://football-data.co.uk/mmz4281/2627/E0.csv
-```
+1. **Full historical SQLite database** — `packages/data` discovers every
+   Premier League CSV linked from `football-data.co.uk/englandm.php` and builds
+   `packages/data/out/premier-league.sqlite`. The current output covers
+   **34 seasons and 12,854 matches** (1993/94 through 2026/27), preserving raw
+   CSV rows plus typed result, statistics, corner, xG and Bet365 odds columns.
 
-The generated snapshot lives at
-`packages/landing/src/data/premier-league.json` and contains 150 match
-rows at the time it was generated. Refresh it with:
+   ```bash
+   pnpm --filter @open-bets/data ingest
+   pnpm --filter @open-bets/data inspect
+   ```
 
-```bash
-pnpm --filter @open-bets/landing data:premier-league
-```
+2. **Current-season static snapshot** — the app imports `E0.csv` for Premier
+   League season **2026/2027** from:
 
-Pass a season folder explicitly when needed:
+   ```text
+   https://football-data.co.uk/mmz4281/2627/E0.csv
+   ```
 
-```bash
-pnpm --filter @open-bets/landing data:premier-league -- 2526
-```
+   The generated snapshot lives at
+   `packages/landing/src/data/premier-league.json` and contains 150 match rows
+   at the time it was generated. Refresh it with:
+
+   ```bash
+   pnpm --filter @open-bets/landing data:premier-league
+   ```
+
+   Pass a season folder explicitly when needed:
+
+   ```bash
+   pnpm --filter @open-bets/landing data:premier-league -- 2526
+   ```
 
 football-data.co.uk republishes results, statistics and bookmaker odds for
 spreadsheet analysis. Keep the source attribution intact and review the
@@ -63,7 +77,7 @@ upstream terms before redistributing data commercially.
 │   │   ├── src/components/sportsbook/
 │   │   ├── src/data/premier-league.json
 │   │   └── src/lib/betting.ts
-│   └── data/     # @open-bets/data — Prisma 8 + SQLite historical data platform
+│   └── data/     # @open-bets/data — Python/uv Premier League SQLite pipeline
 ├── assets/       # brand/source assets
 └── docs/         # product specification and architecture notes
 ```
@@ -74,7 +88,8 @@ sportsbook product.
 
 ## Get started
 
-Requirements: Node 26 and pnpm 12.
+Requirements: Node 26, pnpm 12, Python 3.12+ and uv. uv can install a
+managed Python interpreter automatically on machines without one.
 
 ```bash
 pnpm install
@@ -98,7 +113,14 @@ pnpm --filter @open-bets/landing data:premier-league
 pnpm --filter @open-bets/landing test
 ```
 
-Data-package commands remain documented in
+Data-package commands:
+
+```bash
+pnpm --filter @open-bets/data ingest   # rebuild the full 34-season SQLite output
+pnpm --filter @open-bets/data inspect  # print database coverage and table counts
+```
+
+Further package detail lives in
 [`packages/data/AGENTS.md`](packages/data/AGENTS.md).
 
 ## Responsible-use boundary

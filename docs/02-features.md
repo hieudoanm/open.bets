@@ -10,5 +10,5 @@
 | Fantasy           | `/fantasy/`                         | Archived squad builder + match tracking     |
 | Blog              | `/blog/`                            | Archived data-analysis posts                |
 | Series            | `/blog/series/`                     | Archived grouped post series                |
-| Data platform     | `packages/data`                     | Prisma 8 + SQLite + importers/exports       |
-| Schema docs       | `packages/data`                     | DBML → SVG/PNG diagrams                     |
+| Data platform     | `packages/data`                     | Python/uv ingestion + 34-season SQLite      |
+| Raw preservation  | `packages/data`                     | Typed match columns + raw CSV JSON rows     |

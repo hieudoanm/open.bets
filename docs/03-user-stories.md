@@ -11,7 +11,9 @@
   overround from completed matches.
 - **As a football fan**, I want to browse archived tournaments and analysis.
   _Acceptance:_ `/touraments`, `/fantasy` and `/blog` continue to render.
-- **As a maintainer**, I want the DB schema documented. _Acceptance:_ `pnpm
---filter @open-bets/data dbml` regenerates diagrams.
-- **As a researcher**, I want raw data exports. _Acceptance:_ `export:csv`
-  produces CSVs from SQLite.
+- **As a maintainer**, I want a reproducible database build. _Acceptance:_ `pnpm
+--filter @open-bets/data ingest` downloads every season and atomically rebuilds
+  `out/premier-league.sqlite`.
+- **As a researcher**, I want typed analytics fields without losing source data.
+  _Acceptance:_ `matches` exposes stable typed columns and `raw_rows` preserves
+  ordered CSV values for every ingested match.

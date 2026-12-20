@@ -1,55 +1,14 @@
 {
   "name": "@open-bets/data",
-  "version": "1.0.0",
-  "description": "Football results, statistics and odds data platform backing open.bets",
-  "license": "MIT",
-  "author": {
-    "name": "hieudoanm",
-    "email": "hieu.doan.professional@gmail.com",
-    "url": "https://hieudoanm.github.io"
-  },
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "build": "prisma contract emit && node scripts/contract-to-dbml.ts",
-    "format": "prisma contract format && prettier --cache --write .",
-    "format:check": "prettier --check .",
-    "lint": "prettier --check .",
-    "postinstall": "prisma skills sync || exit 0",
-    "test": "node --test",
-    "typecheck": "tsc --noEmit",
-    "db": "sqlite3 dev.db",
-    "db:web": "kill-port 8001 && datasette dev.db",
-    "contract:emit": "prisma contract emit",
-    "dbml": "node scripts/contract-to-dbml.ts",
-    "export:csv": "node scripts/export-csv.ts",
-    "import:football-data": "node scripts/import-football-data.ts",
-    "import:player-bios": "node scripts/import-player-bios.ts",
-    "import:player-bios-kaggle": "node scripts/import-player-bios-kaggle.ts",
-    "import:transfermarkt": "node scripts/import-transfermarkt.ts",
-    "import:espn": "node scripts/import-espn.ts",
-    "import:statsbomb": "node --max-old-space-size=8192 scripts/import-statsbomb.ts",
-    "import:awards": "node scripts/import-awards.ts",
-    "sizes": "node scripts/file-sizes.ts"
-  },
-  "keywords": [],
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.30.1",
-      "onFail": "download"
-    }
-  },
-  "packageManager": "pnpm@12.30.1",
-  "type": "module",
-  "devDependencies": {
-    "@prisma/cli-engine": "0.12.5",
-    "@prisma/orm-sqlite": "8.0.0-rc.29",
-    "@resvg/resvg-js": "2.6.2",
-    "@types/node": "26.6.12",
-    "dbml-to-svg": "1.0.0",
-    "dotenv": "18.0.10",
-    "kill-port": "2.0.1",
-    "prettier": "3.10.3",
-    "prisma": "8.0.0-rc.45",
-    "typescript": "7.0.2"
+    "build": "uv run python -c \"import compileall; raise SystemExit(not compileall.compile_dir('src', quiet=1, force=True))\"",
+    "typecheck": "uv run mypy src tests",
+    "lint": "uv run ruff check . && uv run ruff format --check .",
+    "test": "uv run pytest",
+    "format": "uv run ruff check --fix . && uv run ruff format .",
+    "ingest": "uv run open-bets-data ingest",
+    "inspect": "uv run open-bets-data inspect"
   }
 }

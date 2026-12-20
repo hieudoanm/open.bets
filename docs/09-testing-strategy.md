@@ -8,6 +8,7 @@ test`, `pnpm build` via Turborepo.
   slip clearing in `src/components/sportsbook/__tests__/Sportsbook.test.tsx`.
 - **Data integrity** — generated Premier League JSON shape, team counts and
   market coverage in `src/data/__tests__/premier-league-data.test.ts`.
-- **Platform** — importer/export script typechecks; contract emit verification.
+- **Data platform** — pytest coverage for source discovery, sparse CSV parsing,
+  normalization, SQLite writes and inspection; Ruff lint/format gates.
 - **Acceptance:** all turbo tasks green; `/`, `/touraments`, `/fantasy` and
   `/blog` render in the static export.

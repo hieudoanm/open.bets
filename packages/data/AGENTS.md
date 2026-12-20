@@ -1,43 +1,45 @@
 # AGENTS.md — packages/data
 
-Prisma 8 data platform. Guidance for agents working in `packages/data`.
+Python + uv Premier League data pipeline. This package replaced the former
+TypeScript implementation.
 
 ## Structure
 
-- `src/prisma/contract.prisma` — data contract; generated `contract.json`/`contract.d.ts`.
-- `schema/schema.{dbml,svg,png}` — regenerated diagrams.
-- `scripts/` — TypeScript importers/ exporters run by `node`.
-- `dev.db` — SQLite database (gitignored, `DATABASE_URL` in `.env`).
-- `export/`, `import/` — CSV dumps and raw download caches (gitignored).
+- `src/open_bets_data/football_data.py` — source discovery, CSV download/parsing,
+  and typed normalization.
+- `src/open_bets_data/db.py` — SQLite schema, atomic output build, and inspection.
+- `src/open_bets_data/cli.py` — `open-bets-data ingest|inspect` CLI.
+- `tests/` — pytest coverage; no network access required.
+- `out/premier-league.sqlite` — generated output database (gitignored).
 
 ## Commands
 
 ```bash
-pnpm prisma contract emit        # contract.prisma -> contract.json/.d.ts
-pnpm prisma db update            # apply contract to dev.db
-pnpm dbml                        # regenerate schema diagrams
-pnpm import:football-data [--leagues E0,SP1] [--seasons N] [--from YYYY] [--to YYYY] [--dry-run]
-pnpm import:espn-stats [--leagues eng.1,...] [--from YYYY] [--to YYYY] [--dry-run] [--names]
-pnpm import:awards [--dry-run] [--refresh]
-pnpm import:statsbomb [--competitions 2,11] [--dry-run]
-pnpm export:csv
-pnpm sizes
+uv sync
+uv run open-bets-data ingest
+uv run open-bets-data inspect
+uv run pytest
+uv run mypy src tests
+uv run ruff check .
+uv run ruff format --check .
+```
+
+Workspace wrappers:
+
+```bash
+pnpm --filter @open-bets/data ingest
+pnpm --filter @open-bets/data test
+pnpm --filter @open-bets/data lint
 ```
 
 ## Conventions
 
-- Prisma 8 ORM project (SQLite via `@prisma/orm-sqlite`). Data contract lives in `src/prisma/contract.prisma`; never edit `contract.json` / `contract.d.ts` by hand. Storage names are snake_case via `@map`/`@@map` on every field/model.
-- Accessors: ORM lane uses model names and field names (`db.orm.Match`, `externalId`); SQL lane uses storage names (`db.sql.match`, `external_id`).
-- Prisma 8 rc.29 write API: single-row filtered updates use `updateFirst(...)` (not the older `update(...)` name).
-- Workflow: edit `contract.prisma` → `pnpm prisma contract emit` → `pnpm prisma db update` (or `migration plan` / `db migrate` for migration-based changes) → `pnpm dbml` regenerates all of them (`schema/schema.{dbml,svg,png}` via `scripts/contract-to-dbml.ts`).
-- Helper scripts live in `scripts/` and are written in TypeScript (`.ts`), run directly with `node` (Node ≥22.6 type stripping; project uses Node 26).
-- Database file: `dev.db` (gitignored), path from `DATABASE_URL` in `.env`.
-- Data import: `node scripts/import-football-data.ts [--leagues E0,SP1] [--seasons N] [--from YYYY] [--to YYYY] [--dry-run]` imports football-data.co.uk CSVs — mmz4281 league files plus `/new/<CODE>.csv` single-file countries (ARG, AUT, BRA, CHN, DNK, FIN, IRL, JPN, MEX, NOR, POL, ROU, RUS, SWE, SWZ, USA; league names embedded per row, results+odds only). Idempotent via `Match.externalId`; `pnpm export:csv` dumps all tables to `export/<table>.csv`; raw source downloads and importer caches live under `import/` (gitignored).
-- ESPN stats import: `pnpm import:espn-stats [--leagues eng.1,esp.1,...] [--from YYYY] [--to YYYY] [--dry-run] [--names]` enriches existing Match rows with ESPN scoreboard team statistics (possession, shots, shots on target, corners, fouls) into `match_team_stat` for ~30 league slugs. Does not create matches; only fills NULL columns (existing values win). `--names` dumps per-league ESPN↔DB team-name canon diffs for alias tuning. Idempotent via `UNIQUE(match_id, team_id)`.
-- Awards import: `pnpm import:awards [--dry-run] [--refresh]` parses Wikipedia wikitext tables (cached under `import/wiki/`) into `award`/`award_winner` — Ballon d'Or (M/F), FIFA World Player, The Best FIFA (player/GK/coach M+W), PFA Player of the Year, European Golden Shoe. Idempotent via `external_id`; player/team/manager names fuzzy-matched.
-- StatsBomb import: `pnpm import:statsbomb [--competitions 2,11] [--dry-run]` streams the hudl/open-data repo tarball once (~1.3 GB) and fills player-level tables (Player, MatchLineup, Goal, MatchEvent, PlayerMatchStat, MatchTeamStat xG, Manager, TeamManager, Venue) plus matches/standings for ~24 competitions incl. World Cups, Euros, Champions League. Matches overlapping football-data leagues (E0/SP1/I1/D1/F1) link to existing Match rows by season+teams+date; team names are fuzzy-matched via `normTeamName`, so some fixtures may still duplicate when names differ (e.g. "Man United" vs "Manchester United").
-
-## Validation
-
-`pnpm typecheck` + `pnpm lint` + `pnpm test` pass; `pnpm build` emits
-contract + schema artifacts cleanly.
+- Runtime dependencies should remain unnecessary unless there is a clear benefit;
+  the ingester currently uses only the Python standard library.
+- Preserve all source CSV data in `raw_rows`; add normalized columns only when
+  they are stable and useful across seasons.
+- The SQLite file is generated atomically. Do not edit or commit it.
+- The pnpm `package.json` exists only to integrate uv commands into Turborepo;
+  do not add Node dependencies to this package.
+- Validate with `pnpm --filter @open-bets/data typecheck`,
+  `pnpm --filter @open-bets/data lint`, and `pnpm --filter @open-bets/data test`.

@@ -8,7 +8,7 @@
 - **Tournaments** — archived competition browser with per-year squads,
   groups/standings tables and interactive knockout brackets.
 - **Fantasy** — archived `SquadManager`: formation picker + match tracking.
-- **Blog** — archived article pages with embedded/runnable `.mars` notebooks;
-  series index grouping posts.
+- **Blog** — corner-analytics article pages with a series index, search and
+  reproducible generated-data methodology.
 - **Design system** — DaisyUI/Tailwind with the open.bets green/yellow sports
   betting palette.
