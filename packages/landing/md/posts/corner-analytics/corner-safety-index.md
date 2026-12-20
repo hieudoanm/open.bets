@@ -46,23 +46,39 @@ still lose money if the available price is shorter than the true probability.
 
 ## Match-total ladder
 
-| Line | Over hit rate | Over Wilson floor | Under hit rate | Under Wilson floor |
-| ---- | ------------- | ----------------- | -------------- | ------------------ |
-| 6.5  | 87.1%         | 85.4%             | 12.9%          | 11.4%              |
-| 7.5  | 77.7%         | 75.7%             | 22.3%          | 20.3%              |
-| 8.5  | 68.3%         | 66.0%             | 31.7%          | 29.5%              |
-| 9.5  | 57.2%         | 54.9%             | 42.8%          | 40.4%              |
-| 10.5 | 46.0%         | 43.6%             | 54.0%          | 51.6%              |
-| 11.5 | 33.4%         | 31.1%             | 66.6%          | 64.3%              |
-| 12.5 | 25.0%         | 23.0%             | 75.0%          | 72.9%              |
-| 13.5 | 16.9%         | 15.2%             | 83.1%          | 81.2%              |
-| 14.5 | 11.0%         | 9.6%              | 89.0%          | 87.4%              |
+The full combined-totals ladder from over 5.5 to over 14.5. **Fair odds** are
+the break-even decimal price implied by the historical hit rate (`1 / hit rate`)
+before any bookmaker margin — if the available price is shorter than the fair
+price, the bet is negative value no matter how safe it feels.
+
+| Line | Over hit rate | Over Wilson floor | Fair over odds | Under hit rate | Under Wilson floor | Fair under odds |
+| ---- | ------------- | ----------------- | -------------- | -------------- | ------------------ | --------------- |
+| 5.5  | 92.9%         | 91.5%             | 1.08           | 7.1%           | 6.0%               | 14.03           |
+| 6.5  | 87.1%         | 85.4%             | 1.15           | 12.9%          | 11.4%              | 7.73            |
+| 7.5  | 77.7%         | 75.7%             | 1.29           | 22.3%          | 20.3%              | 4.49            |
+| 8.5  | 68.3%         | 66.0%             | 1.46           | 31.7%          | 29.5%              | 3.15            |
+| 9.5  | 57.2%         | 54.9%             | 1.75           | 42.8%          | 40.4%              | 2.34            |
+| 10.5 | 46.0%         | 43.6%             | 2.17           | 54.0%          | 51.6%              | 1.85            |
+| 11.5 | 33.4%         | 31.1%             | 3.00           | 66.6%          | 64.3%              | 1.50            |
+| 12.5 | 25.0%         | 23.0%             | 4.00           | 75.0%          | 72.9%              | 1.33            |
+| 13.5 | 16.9%         | 15.2%             | 5.90           | 83.1%          | 81.2%              | 1.20            |
+| 14.5 | 11.0%         | 9.6%              | 9.08           | 89.0%          | 87.4%              | 1.12            |
+
+The extreme low line illustrates why safety and value are different questions.
+Over 5.5 total corners hit 92.9% of the time — the safest position in the entire
+study — but its fair price is only 1.08 decimal (roughly 1/13.0 fractional). A
+bookmaker offering 1/20 (1.05) implies a 95.2% break-even probability,
+comfortably above the historical hit rate, so even this near-certainty is a
+negative-value bet at the prices typically available. The same logic applies in
+reverse at the top of the ladder: under 14.5 is the mirror-image extreme.
 
 The centre of the market is exactly where it should be: over 10.5 landed only
 46.0%, while under 10.5 landed 54.0%. The lesson is not "always bet unders"; it
 is that **the widely quoted pivot line is close to efficient**. The historically
 safer positions sit farther away from the mean and should normally carry worse
-prices.
+prices — which is why the usable sweet spot is the middle rungs (over 7.5 to
+over 9.5), where hit rates of 57.2% to 77.7% leave the most room for the price
+to be wrong.
 
 ## Team-corner candidates
 

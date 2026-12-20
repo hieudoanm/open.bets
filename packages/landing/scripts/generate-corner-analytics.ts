@@ -17,7 +17,7 @@ const outputPath = path.join(
 const postsDirectory = path.join(root, 'md', 'posts', 'corner-analytics');
 
 export const TOTAL_CORNER_LINES = [
-  6.5, 7.5, 8.5, 9.5, 10.5, 11.5, 12.5, 13.5, 14.5,
+  5.5, 6.5, 7.5, 8.5, 9.5, 10.5, 11.5, 12.5, 13.5, 14.5,
 ] as const;
 export const TEAM_CORNER_LINES = [1.5, 2.5, 3.5, 4.5, 5.5] as const;
 
@@ -703,24 +703,32 @@ ${markdownTable(
 
 ## Match-total ladder
 
+The full combined-totals ladder from over 5.5 to over 14.5. **Fair odds** are the break-even decimal price implied by the historical hit rate (\`1 / hit rate\`) before any bookmaker margin — if the available price is shorter than the fair price, the bet is negative value no matter how safe it feels.
+
 ${markdownTable(
   [
     'Line',
     'Over hit rate',
     'Over Wilson floor',
+    'Fair over odds',
     'Under hit rate',
     'Under Wilson floor',
+    'Fair under odds',
   ],
   analytics.totalLines.map((line) => [
     line.line.toFixed(1),
     percent(line.overRate),
     percent(line.overWilsonLowerBound),
+    line.overRate > 0 ? decimal(1 / line.overRate) : '—',
     percent(line.underRate),
     percent(line.underWilsonLowerBound),
+    line.underRate > 0 ? decimal(1 / line.underRate) : '—',
   ])
 )}
 
-The centre of the market is exactly where it should be: over 10.5 landed only ${percent(totalLine(analytics, 10.5).overRate)}, while under 10.5 landed ${percent(totalLine(analytics, 10.5).underRate)}. The lesson is not "always bet unders"; it is that **the widely quoted pivot line is close to efficient**. The historically safer positions sit farther away from the mean and should normally carry worse prices.
+The extreme low line illustrates why safety and value are different questions. Over 5.5 total corners hit ${percent(totalLine(analytics, 5.5).overRate)} of the time — the safest position in the entire study — but its fair price is only ${decimal(1 / totalLine(analytics, 5.5).overRate)} decimal (roughly 1/${decimal(totalLine(analytics, 5.5).overRate / (1 - totalLine(analytics, 5.5).overRate), 1)} fractional). A bookmaker offering 1/20 (1.05) implies a ${percent(1 / 1.05, 1)} break-even probability, comfortably above the historical hit rate, so even this near-certainty is a negative-value bet at the prices typically available. The same logic applies in reverse at the top of the ladder: under 14.5 is the mirror-image extreme.
+
+The centre of the market is exactly where it should be: over 10.5 landed only ${percent(totalLine(analytics, 10.5).overRate)}, while under 10.5 landed ${percent(totalLine(analytics, 10.5).underRate)}. The lesson is not "always bet unders"; it is that **the widely quoted pivot line is close to efficient**. The historically safer positions sit farther away from the mean and should normally carry worse prices — which is why the usable sweet spot is the middle rungs (over 7.5 to over 9.5), where hit rates of ${percent(totalLine(analytics, 9.5).overRate)} to ${percent(totalLine(analytics, 7.5).overRate)} leave the most room for the price to be wrong.
 
 ## Team-corner candidates
 

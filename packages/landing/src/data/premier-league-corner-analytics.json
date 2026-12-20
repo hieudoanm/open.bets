@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:54:39.131Z",
+  "generatedAt": "2026-12-20T15:35:22.663Z",
   "league": "Premier League",
   "country": "England",
   "seasonWindow": "2022/23–2026/27",
@@ -25,6 +25,16 @@
   "awayCornerWinRate": 0.362874,
   "homeAwayCornerCorrelation": -0.343857,
   "totalLines": [
+    {
+      "line": 5.5,
+      "matches": 1670,
+      "overHits": 1551,
+      "underHits": 119,
+      "overRate": 0.928743,
+      "underRate": 0.071257,
+      "overWilsonLowerBound": 0.915395,
+      "underWilsonLowerBound": 0.059878
+    },
     {
       "line": 6.5,
       "matches": 1670,
@@ -229,6 +239,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 151,
+          "matches": 167,
+          "rate": 0.904192,
+          "wilsonLowerBound": 0.850041
+        },
+        {
           "line": 6.5,
           "hits": 132,
           "matches": 167,
@@ -342,6 +359,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 151,
+          "matches": 167,
+          "rate": 0.904192,
+          "wilsonLowerBound": 0.850041
+        },
         {
           "line": 6.5,
           "hits": 138,
@@ -457,6 +481,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 160,
+          "matches": 167,
+          "rate": 0.958084,
+          "wilsonLowerBound": 0.916016
+        },
+        {
           "line": 6.5,
           "hits": 156,
           "matches": 167,
@@ -570,6 +601,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 156,
+          "matches": 167,
+          "rate": 0.934132,
+          "wilsonLowerBound": 0.885914
+        },
         {
           "line": 6.5,
           "hits": 147,
@@ -685,6 +723,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 154,
+          "matches": 167,
+          "rate": 0.922156,
+          "wilsonLowerBound": 0.87138
+        },
+        {
           "line": 6.5,
           "hits": 144,
           "matches": 167,
@@ -798,6 +843,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 157,
+          "matches": 167,
+          "rate": 0.94012,
+          "wilsonLowerBound": 0.893293
+        },
         {
           "line": 6.5,
           "hits": 147,
@@ -913,6 +965,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 154,
+          "matches": 167,
+          "rate": 0.922156,
+          "wilsonLowerBound": 0.87138
+        },
+        {
           "line": 6.5,
           "hits": 139,
           "matches": 167,
@@ -1026,6 +1085,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 155,
+          "matches": 167,
+          "rate": 0.928144,
+          "wilsonLowerBound": 0.878612
+        },
         {
           "line": 6.5,
           "hits": 145,
@@ -1141,6 +1207,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 158,
+          "matches": 167,
+          "rate": 0.946108,
+          "wilsonLowerBound": 0.900761
+        },
+        {
           "line": 6.5,
           "hits": 148,
           "matches": 167,
@@ -1254,6 +1327,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 159,
+          "matches": 167,
+          "rate": 0.952096,
+          "wilsonLowerBound": 0.90833
+        },
         {
           "line": 6.5,
           "hits": 148,
@@ -1369,6 +1449,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 149,
+          "matches": 167,
+          "rate": 0.892216,
+          "wilsonLowerBound": 0.836065
+        },
+        {
           "line": 6.5,
           "hits": 140,
           "matches": 167,
@@ -1482,6 +1569,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 157,
+          "matches": 167,
+          "rate": 0.94012,
+          "wilsonLowerBound": 0.893293
+        },
         {
           "line": 6.5,
           "hits": 150,
@@ -1597,6 +1691,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 158,
+          "matches": 167,
+          "rate": 0.946108,
+          "wilsonLowerBound": 0.900761
+        },
+        {
           "line": 6.5,
           "hits": 147,
           "matches": 167,
@@ -1710,6 +1811,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 157,
+          "matches": 167,
+          "rate": 0.94012,
+          "wilsonLowerBound": 0.893293
+        },
         {
           "line": 6.5,
           "hits": 150,
@@ -1825,6 +1933,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 159,
+          "matches": 167,
+          "rate": 0.952096,
+          "wilsonLowerBound": 0.90833
+        },
+        {
           "line": 6.5,
           "hits": 153,
           "matches": 167,
@@ -1938,6 +2053,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 138,
+          "matches": 152,
+          "rate": 0.907895,
+          "wilsonLowerBound": 0.851338
+        },
         {
           "line": 6.5,
           "hits": 129,
@@ -2053,6 +2175,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 141,
+          "matches": 152,
+          "rate": 0.927632,
+          "wilsonLowerBound": 0.875067
+        },
+        {
           "line": 6.5,
           "hits": 132,
           "matches": 152,
@@ -2166,6 +2295,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 79,
+          "matches": 91,
+          "rate": 0.868132,
+          "wilsonLowerBound": 0.783511
+        },
         {
           "line": 6.5,
           "hits": 72,
@@ -2281,6 +2417,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 73,
+          "matches": 76,
+          "rate": 0.960526,
+          "wilsonLowerBound": 0.89025
+        },
+        {
           "line": 6.5,
           "hits": 70,
           "matches": 76,
@@ -2394,6 +2537,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 72,
+          "matches": 76,
+          "rate": 0.947368,
+          "wilsonLowerBound": 0.872341
+        },
         {
           "line": 6.5,
           "hits": 68,
@@ -2509,6 +2659,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 70,
+          "matches": 76,
+          "rate": 0.921053,
+          "wilsonLowerBound": 0.838271
+        },
+        {
           "line": 6.5,
           "hits": 65,
           "matches": 76,
@@ -2622,6 +2779,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 46,
+          "matches": 53,
+          "rate": 0.867925,
+          "wilsonLowerBound": 0.751595
+        },
         {
           "line": 6.5,
           "hits": 44,
@@ -2737,6 +2901,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 45,
+          "matches": 53,
+          "rate": 0.849057,
+          "wilsonLowerBound": 0.729455
+        },
+        {
           "line": 6.5,
           "hits": 42,
           "matches": 53,
@@ -2850,6 +3021,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 37,
+          "matches": 38,
+          "rate": 0.973684,
+          "wilsonLowerBound": 0.865048
+        },
         {
           "line": 6.5,
           "hits": 36,
@@ -2965,6 +3143,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 37,
+          "matches": 38,
+          "rate": 0.973684,
+          "wilsonLowerBound": 0.865048
+        },
+        {
           "line": 6.5,
           "hits": 37,
           "matches": 38,
@@ -3079,6 +3264,13 @@
       ],
       "totalLineRates": [
         {
+          "line": 5.5,
+          "hits": 14,
+          "matches": 15,
+          "rate": 0.933333,
+          "wilsonLowerBound": 0.701829
+        },
+        {
           "line": 6.5,
           "hits": 14,
           "matches": 15,
@@ -3192,6 +3384,13 @@
         }
       ],
       "totalLineRates": [
+        {
+          "line": 5.5,
+          "hits": 15,
+          "matches": 15,
+          "rate": 1,
+          "wilsonLowerBound": 0.796111
+        },
         {
           "line": 6.5,
           "hits": 15,
