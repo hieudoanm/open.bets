@@ -1,6 +1,6 @@
 {
   "name": "@open-bets/data",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "private": true,
   "scripts": {
     "build": "uv run python -c \"import compileall; raise SystemExit(not compileall.compile_dir('src', quiet=1, force=True))\"",
