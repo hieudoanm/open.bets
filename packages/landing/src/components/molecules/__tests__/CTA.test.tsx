@@ -7,7 +7,7 @@ const PROPS = {
   primary: { label: 'Spin the wheel', href: '/foods/wheel/' },
   secondary: {
     label: 'Star on GitHub',
-    href: 'https://github.com/hieudoanm/soccers',
+    href: 'https://github.com/hieudoanm/open.bets',
     external: true,
   },
 };
@@ -26,7 +26,7 @@ describe('CTA', () => {
     ).toHaveAttribute('href', '/foods/wheel');
     expect(
       screen.getByRole('link', { name: 'Star on GitHub' })
-    ).toHaveAttribute('href', 'https://github.com/hieudoanm/soccers');
+    ).toHaveAttribute('href', 'https://github.com/hieudoanm/open.bets');
   });
 
   it('renders a hash CTA and omits the secondary action', () => {

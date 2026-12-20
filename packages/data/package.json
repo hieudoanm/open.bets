@@ -1,7 +1,7 @@
 {
-  "name": "@soccers/data",
+  "name": "@open-bets/data",
   "version": "1.0.0",
-  "description": "Football/soccer historical data platform (Prisma 8 + SQLite)",
+  "description": "Football results, statistics and odds data platform backing open.bets",
   "license": "MIT",
   "author": {
     "name": "hieudoanm",

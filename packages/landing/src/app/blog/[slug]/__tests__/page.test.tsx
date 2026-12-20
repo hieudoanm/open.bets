@@ -15,7 +15,7 @@ describe('BlogPostPage', () => {
   it('renders the post title, tags and content', async () => {
     await renderPost('welcome-to-soccers');
     expect(
-      screen.getAllByRole('heading', { name: 'Welcome to soccers' }).length
+      screen.getAllByRole('heading', { name: 'Welcome to open.bets' }).length
     ).toBeGreaterThan(0);
     expect(screen.getByText('intro')).toBeInTheDocument();
     expect(screen.getByTestId('markdown')).toBeInTheDocument();

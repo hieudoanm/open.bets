@@ -3,37 +3,41 @@
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#0A0A0A" stroke-opacity=".045"/>
     </pattern>
-    <!-- monochrome bg -->
   </defs>
 
-  <rect width="1280" height="640" fill="#FAFAFA"/>
+  <rect width="1280" height="640" fill="#F7FAF7"/>
   <rect width="1280" height="640" fill="url(#grid)"/>
+  <circle cx="1115" cy="84" r="230" fill="#007A48" opacity=".10"/>
+  <circle cx="116" cy="565" r="190" fill="#FFD23F" opacity=".20"/>
 
-  <!-- Header -->
-  <g font-family="Arial, Helvetica, sans-serif" fill="#0A0A0A">
-    <text x="76" y="75" font-size="17" font-weight="700" letter-spacing="3">SOCCERS</text>
-    <text x="1204" y="75" text-anchor="end" font-size="12" letter-spacing="2" fill="#737373">HIEUDOANM.GITHUB.IO</text>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#102019">
+    <text x="76" y="75" font-size="17" font-weight="700" letter-spacing="3">OPEN.BETS</text>
+    <text x="1204" y="75" text-anchor="end" font-size="12" letter-spacing="2" fill="#627166">HIEUDOANM.GITHUB.IO/OPEN.BETS</text>
   </g>
-  <path d="M76 100H1204" stroke="#0A0A0A" stroke-opacity=".18"/>
+  <path d="M76 100H1204" stroke="#102019" stroke-opacity=".18"/>
 
-  <!-- Logo -->
-  <g transform="translate(75 105) scale(0.95)">
-<g transform="translate(84.00 84.00) scale(0.4922)" fill="#0A0A0A">
-    <path d="M417.3 360.1l-71.6-4.8c-5.2-.3-10.3 1.1-14.5 4.2s-7.2 7.4-8.4 12.5l-17.6 69.6C289.5 445.8 273 448 256 448s-33.5-2.2-49.2-6.4L189.2 372c-1.3-5-4.3-9.4-8.4-12.5s-9.3-4.5-14.5-4.2l-71.6 4.8c-17.6-27.2-28.5-59.2-30.4-93.6L125 228.3c4.4-2.8 7.6-7 9.2-11.9s1.4-10.2-.5-15l-26.7-66.6C128 109.2 155.3 89 186.7 76.9l55.2 46c4 3.3 9 5.1 14.1 5.1s10.2-1.8 14.1-5.1l55.2-46c31.3 12.1 58.7 32.3 79.6 57.9l-26.7 66.6c-1.9 4.8-2.1 10.1-.5 15s4.9 9.1 9.2 11.9l60.7 38.2c-1.9 34.4-12.8 66.4-30.4 93.6zM256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm14.1-325.7c-8.4-6.1-19.8-6.1-28.2 0L194 221c-8.4 6.1-11.9 16.9-8.7 26.8l18.3 56.3c3.2 9.9 12.4 16.6 22.8 16.6l59.2 0c10.4 0 19.6-6.7 22.8-16.6l18.3-56.3c3.2-9.9-.3-20.7-8.7-26.8l-47.9-34.8z"/>
-  </g>
-  </g>
-
-  <!-- Main -->
-  <g font-family="Arial, Helvetica, sans-serif" fill="#0A0A0A">
-    <text x="490" y="190" font-size="16" letter-spacing="3" fill="#737373">FOOTBALL DATA</text>
-    <text x="484" y="280" font-size="76" font-weight="700" letter-spacing="-4">soccers</text>
-    <text x="490" y="350" font-size="23" fill="#555555">Football data platform &amp; analysis notebooks.</text>
+  <g transform="translate(76 142)">
+    <rect width="190" height="190" fill="#FFFFFF" rx="34" stroke="#102019" stroke-opacity=".10"/>
+    <g transform="translate(37 37) scale(.453125)" fill="#0A0A0A">
+      <path d="M232,104a8,8,0,0,0,8-8V64a16,16,0,0,0-16-16H32A16,16,0,0,0,16,64V96a8,8,0,0,0,8,8,24,24,0,0,1,0,48,8,8,0,0,0-8,8v32a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V160a8,8,0,0,0-8-8,24,24,0,0,1,0-48ZM32,167.2a40,40,0,0,0,0-78.4V64H88V192H32Zm192,0V192H104V64H224V88.8a40,40,0,0,0,0,78.4Z"/>
+    </g>
   </g>
 
-  <!-- Footer -->
-  <path d="M76 570H1204" stroke="#0A0A0A" stroke-opacity=".18"/>
-  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#737373" letter-spacing="1.5">
-    <text x="76" y="598">sqlite · prisma · ~300k matches</text>
-    <text x="1204" y="598" text-anchor="end">HIEUDOANM.GITHUB.IO/SOCCERS/</text>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#102019">
+    <text x="310" y="180" font-size="16" font-weight="700" letter-spacing="3" fill="#007A48">FOOTBALL ODDS · OPEN DATA</text>
+    <text x="304" y="272" font-size="82" font-weight="900" letter-spacing="-4">open.bets</text>
+    <text x="310" y="332" font-size="25" fill="#526258">Open-source sportsbook interface for results,</text>
+    <text x="310" y="366" font-size="25" fill="#526258">historical prices and market analysis.</text>
+  </g>
+
+  <g transform="translate(310 414)">
+    <rect width="342" height="58" rx="29" fill="#007A48"/>
+    <text x="171" y="37" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">PREMIER LEAGUE DEMO</text>
+  </g>
+
+  <path d="M76 570H1204" stroke="#102019" stroke-opacity=".18"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#627166" letter-spacing="1.5">
+    <text x="76" y="598">NO REAL-MONEY WAGERING · DATA: FOOTBALL-DATA.CO.UK</text>
+    <text x="1204" y="598" text-anchor="end">MIT LICENSED</text>
   </g>
 </svg>

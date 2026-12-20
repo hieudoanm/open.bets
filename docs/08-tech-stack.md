@@ -2,7 +2,7 @@
 
 | Layer      | Technology                                        |
 | ---------- | ------------------------------------------------- |
-| Runtime    | Node 26.13.1, pnpm 12.23.0                        |
+| Runtime    | Node 26.15.1, pnpm 12.30.1                        |
 | Monorepo   | pnpm workspaces + Turborepo                       |
 | Data       | Prisma 8 (`@prisma/orm-sqlite`), SQLite           |
 | Scripts    | TypeScript run natively by Node (no transpile)    |

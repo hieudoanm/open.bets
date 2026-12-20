@@ -1,7 +1,7 @@
 # AGENTS.md — packages/landing
 
-Next.js site: marketing home, blog, `/touraments` browser, `/fantasy` squad
-builder. Static export deployed to GitHub Pages.
+Next.js static export deployed to GitHub Pages. `/` is the open.bets sportsbook;
+the blog, `/touraments`, and `/fantasy` are archived/experimental routes.
 
 ## Commands
 
@@ -11,6 +11,7 @@ pnpm typecheck
 pnpm lint
 pnpm test
 pnpm build   # static export -> out/
+pnpm data:premier-league  # refresh Premier League JSON from football-data.co.uk
 ```
 
 <!-- BEGIN:nextjs-agent-rules -->

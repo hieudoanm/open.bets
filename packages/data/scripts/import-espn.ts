@@ -122,7 +122,7 @@ async function fetchScoreboard(slug: string, dates: string): Promise<EspnEvent[]
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
       const res = await fetch(url, {
-        headers: { 'User-Agent': 'soccers-import/1.0' },
+        headers: { 'User-Agent': 'open-bets-import/1.0' },
       });
       if (res.status === 429 || res.status >= 500) {
         await sleep(1000 * (attempt + 1));

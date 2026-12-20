@@ -22,13 +22,13 @@ describe('RootLayout', () => {
     );
     expect(document.documentElement).toHaveAttribute(
       'data-theme',
-      'soccers-light'
+      'openbets-light'
     );
   });
 });
 
 describe('metadata', () => {
   it('has correct title', () => {
-    expect(metadata.title).toBe('soccers');
+    expect(metadata.title).toBe('open.bets');
   });
 });

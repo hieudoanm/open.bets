@@ -32,8 +32,13 @@ if [ -f "$BRANDING_SVG/logo.svg" ]; then
   echo "copied $BRANDING_SVG/logo.svg -> $PUBLIC_DIR/logo.svg"
 fi
 
+if [ -f "$BRANDING_SVG/favicon.svg" ]; then
+  cp "$BRANDING_SVG/favicon.svg" "$PUBLIC_DIR/favicon.svg"
+  echo "copied $BRANDING_SVG/favicon.svg -> $PUBLIC_DIR/favicon.svg"
+fi
+
 if [ -f "$BRANDING_SVG/og.svg" ]; then
-  rsvg-convert -w 1200 -h 630 -o "$PUBLIC_DIR/og.png" "$BRANDING_SVG/og.svg"
+  rsvg-convert -w 1280 -h 640 -o "$PUBLIC_DIR/og.png" "$BRANDING_SVG/og.svg"
   echo "rendered $BRANDING_SVG/og.svg -> $PUBLIC_DIR/og.png"
 fi
 

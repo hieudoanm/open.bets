@@ -1,13 +1,17 @@
 # 03 — User Stories
 
-- **As a football fan**, I want to browse a tournament's squads and
-  knockout bracket. _Acceptance:_ `/touraments/<t>/<year>` renders
-  groups/standings + interactive bracket.
-- **As a fantasy player**, I want to build a squad. _Acceptance:_
-  `/fantasy/` offers formations and match tracking.
-- **As a data analyst**, I want to reproduce a blog analysis. _Acceptance:_
-  each post links a runnable `.mars` notebook.
-- **As a maintainer**, I want the DB schema documented. _Acceptance:_
-  `pnpm --filter @soccers/data dbml` regenerates diagrams.
-- **As a researcher**, I want raw data exports. _Acceptance:_
-  `export:csv` produces CSVs from SQLite.
+- **As a football data explorer**, I want to inspect historical bookmaker
+  prices beside results and match statistics. _Acceptance:_ `/` renders a
+  coupon with opening/closing odds and expandable match details.
+- **As a learner**, I want to understand accumulator maths without wagering.
+  _Acceptance:_ the demo slip combines decimal odds and shows potential return
+  while stating that no bet is placed.
+- **As a market analyst**, I want summary statistics. _Acceptance:_ `/` derives
+  the league table, outcome split, goal rate, favourite strike rate and 1X2
+  overround from completed matches.
+- **As a football fan**, I want to browse archived tournaments and analysis.
+  _Acceptance:_ `/touraments`, `/fantasy` and `/blog` continue to render.
+- **As a maintainer**, I want the DB schema documented. _Acceptance:_ `pnpm
+--filter @open-bets/data dbml` regenerates diagrams.
+- **As a researcher**, I want raw data exports. _Acceptance:_ `export:csv`
+  produces CSVs from SQLite.

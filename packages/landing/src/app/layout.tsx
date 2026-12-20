@@ -9,17 +9,20 @@ import { repositoryUrl, siteName, siteUrl } from '@/lib/site';
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
 export const metadata: Metadata = {
-  title: 'soccers',
-  description: 'Every match. Every stat. One database.',
+  title: 'open.bets',
+  description:
+    'An open-source football sportsbook interface and odds explorer.',
   keywords: [
+    'open source sportsbook',
+    'football odds',
+    'premier league',
+    'sports betting demo',
     'football data',
-    'soccer data',
-    'football statistics',
-    'sqlite',
-    'prisma',
     'open data',
   ],
-  authors: [{ name: 'hieudoan', url: 'https://github.com/hieudoanm/soccers' }],
+  authors: [
+    { name: 'hieudoan', url: 'https://github.com/hieudoanm/open.bets' },
+  ],
   category: 'sports',
   icons: {
     icon: [
@@ -32,23 +35,23 @@ export const metadata: Metadata = {
     type: 'website',
     siteName,
     url: siteUrl,
-    title: 'soccers — Every match. Every stat. One database.',
+    title: 'open.bets — open-source football sportsbook demo',
     description:
-      'A historical football/soccer data platform: ~300k matches, event-level stats, 60+ leagues, SQLite via Prisma 8.',
+      'A bet365-style open-source interface for exploring historical football odds, results, tables and market statistics.',
     images: [
       {
         url: `${siteUrl}/og.png`,
         width: 1280,
         height: 640,
-        alt: 'soccers — Every match. Every stat. One database.',
+        alt: 'open.bets — open-source football sportsbook demo',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'soccers — Every match. Every stat. One database.',
+    title: 'open.bets — open-source football sportsbook demo',
     description:
-      'A historical football/soccer data platform: ~300k matches, event-level stats, 60+ leagues, SQLite via Prisma 8.',
+      'A bet365-style open-source interface for exploring historical football odds, results, tables and market statistics.',
     images: [`${siteUrl}/og.png`],
   },
 };
@@ -61,17 +64,18 @@ export const viewport: Viewport = {
 const inter = Inter({ subsets: ['latin'] });
 
 const NAV_LINKS = [
+  { label: 'Sportsbook', href: '/' },
+  { label: 'Results', href: '/#results' },
+  { label: 'Table', href: '/#table' },
   { label: 'Blog', href: '/blog/' },
-  { label: 'Fantasy', href: '/fantasy/' },
-  { label: 'Tournaments', href: '/touraments/' },
 ];
 
-const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('soccers-theme');if(!t){t='soccers-light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`;
+const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('openbets-theme');if(!t){t='openbets-light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`;
 
 const RootLayout: FC<{ children: ReactNode }> = ({ children }) => (
   <html
     lang="en"
-    data-theme="soccers-light"
+    data-theme="openbets-light"
     suppressHydrationWarning
     className={inter.className}>
     <body className="bg-base-100 text-base-content flex min-h-screen flex-col">
@@ -85,7 +89,7 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => (
       <div className="flex-1">{children}</div>
       <Footer
         name={siteName}
-        tagline="Football data · SQLite · MIT licensed"
+        tagline="Open-source demo · not affiliated with bet365 · no real-money wagering · data: football-data.co.uk"
         githubUrl={repositoryUrl}
       />
     </body>

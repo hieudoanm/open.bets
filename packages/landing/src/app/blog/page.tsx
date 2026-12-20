@@ -7,14 +7,14 @@ import { siteName, siteUrl } from '@/lib/site';
 export const metadata: Metadata = {
   title: `Blog | ${siteName}`,
   description:
-    'Posts on football data analysis, the soccers dataset, and experiments run with Mars.',
+    'Posts on football data analysis, the open.bets dataset, and experiments run with Mars.',
   alternates: {
     canonical: `${siteUrl}/blog`,
   },
   openGraph: {
     title: `Blog | ${siteName}`,
     description:
-      'Posts on football data analysis, the soccers dataset, and experiments run with Mars.',
+      'Posts on football data analysis, the open.bets dataset, and experiments run with Mars.',
     url: `${siteUrl}/blog`,
     siteName,
     type: 'website',
@@ -31,8 +31,8 @@ export default function BlogPage() {
           Blog
         </h1>
         <p className="text-base-content/60 mt-2">
-          Football data analysis, the soccers dataset, and experiments run with
-          Mars.
+          Football data analysis, the open.bets dataset, and experiments run
+          with Mars.
         </p>
         <p className="text-base-content/50 mt-1 text-sm">
           {posts.length} {posts.length === 1 ? 'post' : 'posts'} ·{' '}

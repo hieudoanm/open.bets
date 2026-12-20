@@ -161,7 +161,7 @@ async function ensureLeague(code: string): Promise<number> {
           externalId: `fdc:${code}`,
         });
   } else if (!dryRun) {
-    await db.orm.League.where({ code }).update({ name: info.name, countryId });
+    await db.orm.League.where({ code }).updateFirst({ name: info.name, countryId });
   }
   leagueIds.set(code, row.id);
   return row.id;
@@ -187,7 +187,7 @@ async function ensureLeagueWithInfo(
           externalId: `fdc:${code}`,
         });
   } else if (!dryRun) {
-    await db.orm.League.where({ code }).update({ name, countryId });
+    await db.orm.League.where({ code }).updateFirst({ name, countryId });
   }
   leagueIds.set(code, row.id);
   return row.id;
@@ -440,7 +440,7 @@ async function persistStandings(
       position: pos + 1,
       form: e.form.slice(-5).join(''),
     };
-    if (existingSt) await db.orm.Standing.where({ id: existingSt.id }).update(data);
+    if (existingSt) await db.orm.Standing.where({ id: existingSt.id }).updateFirst(data);
     else await db.orm.Standing.create({ seasonId, leagueId, teamId, ...data });
   }
 }
@@ -789,7 +789,7 @@ async function main() {
       const latest = seasons.reduce((a, b) => (a.year > b.year ? a : b));
       for (const s of seasons) {
         if (s.current !== (s.id === latest.id)) {
-          await db.orm.Season.where({ id: s.id }).update({
+          await db.orm.Season.where({ id: s.id }).updateFirst({
             current: s.id === latest.id,
           });
         }

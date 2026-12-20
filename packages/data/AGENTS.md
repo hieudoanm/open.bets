@@ -28,6 +28,7 @@ pnpm sizes
 
 - Prisma 8 ORM project (SQLite via `@prisma/orm-sqlite`). Data contract lives in `src/prisma/contract.prisma`; never edit `contract.json` / `contract.d.ts` by hand. Storage names are snake_case via `@map`/`@@map` on every field/model.
 - Accessors: ORM lane uses model names and field names (`db.orm.Match`, `externalId`); SQL lane uses storage names (`db.sql.match`, `external_id`).
+- Prisma 8 rc.29 write API: single-row filtered updates use `updateFirst(...)` (not the older `update(...)` name).
 - Workflow: edit `contract.prisma` → `pnpm prisma contract emit` → `pnpm prisma db update` (or `migration plan` / `db migrate` for migration-based changes) → `pnpm dbml` regenerates all of them (`schema/schema.{dbml,svg,png}` via `scripts/contract-to-dbml.ts`).
 - Helper scripts live in `scripts/` and are written in TypeScript (`.ts`), run directly with `node` (Node ≥22.6 type stripping; project uses Node 26).
 - Database file: `dev.db` (gitignored), path from `DATABASE_URL` in `.env`.

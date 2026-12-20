@@ -826,7 +826,7 @@ async function ensurePlayer(sbPlayerId: number): Promise<number> {
           position: (position ?? undefined) as never,
         });
   } else if (!dryRun && position && !row.position) {
-    await db.orm.Player.where({ id: row.id }).update({ position: position as never });
+    await db.orm.Player.where({ id: row.id }).updateFirst({ position: position as never });
   }
   playerIds.set(sbPlayerId, row.id);
   return row.id;
@@ -1242,7 +1242,8 @@ async function main() {
       if (u.venueId != null) data.venueId = u.venueId;
       if (u.refereeId != null) data.refereeId = u.refereeId;
       if (u.matchday != null) data.matchday = u.matchday;
-      if (Object.keys(data).length) await db.orm.Match.where({ id: u.id }).update(data as never);
+      if (Object.keys(data).length)
+        await db.orm.Match.where({ id: u.id }).updateFirst(data as never);
     }
   }
 
@@ -1409,7 +1410,7 @@ async function main() {
     for (const u of mtsXgUpdates) {
       const ex = await db.orm.MatchTeamStat.first({ matchId: u.matchId, teamId: u.teamId });
       if (ex && ex.expectedGoals == null) {
-        await db.orm.MatchTeamStat.where({ id: ex.id }).update({ expectedGoals: u.xg });
+        await db.orm.MatchTeamStat.where({ id: ex.id }).updateFirst({ expectedGoals: u.xg });
       }
     }
   }
@@ -1493,7 +1494,7 @@ async function main() {
         form: s.form.slice(-5).join(''),
       };
       const ex = await db.orm.Standing.first({ seasonId: sid, teamId });
-      if (ex) await db.orm.Standing.where({ id: ex.id }).update(data);
+      if (ex) await db.orm.Standing.where({ id: ex.id }).updateFirst(data);
       else
         await db.orm.Standing.create({ seasonId: sid, leagueId: info.leagueId, teamId, ...data });
     }
@@ -1507,7 +1508,7 @@ async function main() {
       if (pid == null || tid == null) continue;
       const p = await db.orm.Player.first({ id: pid });
       if (p && p.currentTeamId !== tid) {
-        await db.orm.Player.where({ id: pid }).update({ currentTeamId: tid });
+        await db.orm.Player.where({ id: pid }).updateFirst({ currentTeamId: tid });
       }
     }
   }

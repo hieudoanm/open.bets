@@ -1,5 +1,10 @@
 // use prisma-8
 // Football / soccer data contract for Prisma ORM (SQLite)
+
+capabilities {
+  +sqlite3_38
+  +sqliteDriver
+}
 enum CompetitionType {
   LEAGUE
   CUP

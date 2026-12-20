@@ -1,14 +1,13 @@
 # 00 — Overview
 
-Product vision and scope for `soccers`.
+Product vision and scope for `open.bets`.
 
-- **What it is:** a historical football data platform + analysis blog —
-  ~300k matches, 11k+ players with event-level stats across 60+ leagues
-  in SQLite (Prisma 8), surfaced through a Next.js site with tournament
-  browsers, a fantasy squad builder, and Mars-notebook-backed blog posts.
-- **Why it exists:** make football data explorable and analyzable —
-  browse competitions, build squads, reproduce data stories.
-- **Surfaces:** `packages/data` (data platform), `packages/landing`
-  (Next.js site), `.mars` notebooks, `assets/`.
-- **Scope boundary:** static-export site — no server runtime; data lives
-  in the repo's SQLite db + generated exports.
+- **What it is:** an open-source, educational sportsbook interface backed by
+  open football data — plus the historical football data platform and archived
+  analysis routes inherited from the original Soccers project.
+- **Why it exists:** make bookmaker-style football odds, results, market
+  margins and match statistics explorable without real-money wagering.
+- **Surfaces:** `packages/landing` (Next.js sportsbook and archived routes),
+  `packages/data` (Prisma 8/SQLite data platform), `assets/`.
+- **Scope boundary:** static-export site — no server runtime, no accounts, no
+  payments and no real-money betting; data is baked in at build time.

@@ -420,7 +420,7 @@
 </g>
 <!-- award_winner&#45;&gt;manager -->
 <!-- award_winner&#45;&gt;manager -->
-<g id="edge8" class="edge">
+<g id="edge4" class="edge">
 <title>award_winner:e&#45;&gt;manager:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-9851.83C608.88,-9851.83 547.76,-9702.22 646.23,-9648.63 769.49,-9581.55 1159.57,-9688.14 1276.55,-9610.63 1406.3,-9524.66 1284.7,-9301.38 1423.03,-9287.51"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.89,-9291.02 1432.71,-9287.05 1422.56,-9284.03 1422.89,-9291.02"/>
@@ -511,7 +511,7 @@
 </g>
 <!-- award_winner&#45;&gt;player -->
 <!-- award_winner&#45;&gt;player -->
-<g id="edge4" class="edge">
+<g id="edge6" class="edge">
 <title>award_winner:e&#45;&gt;player:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-9731.03C840.94,-9731.03 432.27,-3626.44 755.85,-3459.52"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="756.49,-3462.97 765.33,-3457.14 754.78,-3456.18 756.49,-3462.97"/>
@@ -586,7 +586,7 @@
 </g>
 <!-- award_winner&#45;&gt;team -->
 <!-- award_winner&#45;&gt;team -->
-<g id="edge6" class="edge">
+<g id="edge8" class="edge">
 <title>award_winner:e&#45;&gt;team:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-9549.83C655.32,-9549.83 583.17,-9367.85 610.23,-9211.63 619.02,-9160.9 611.11,-7396.27 646.23,-7358.63 742.17,-7255.82 1180.18,-7405.04 1276.55,-7302.63 1325.76,-7250.34 1304.27,-6081.96 1312.55,-6010.63 1343.64,-5742.85 1169.2,-5417.62 1422.81,-5405.95"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.79,-5409.45 1432.71,-5405.73 1422.63,-5402.46 1422.79,-5409.45"/>
@@ -826,12 +826,21 @@
 </g>
 <!-- goal&#45;&gt;match -->
 <!-- goal&#45;&gt;match -->
-<g id="edge10" class="edge">
+<g id="edge12" class="edge">
 <title>goal:e&#45;&gt;match:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-4765.43C781.49,-4765.43 490.37,-5996.84 755.4,-6038.93"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="754.97,-6042.4 765.21,-6039.68 755.51,-6035.42 754.97,-6042.4"/>
 <text xml:space="preserve" text-anchor="middle" x="760.84" y="-6011.23" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">1</text>
 <text xml:space="preserve" text-anchor="middle" x="490.55" y="-4736.63" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">*</text>
+</g>
+<!-- goal&#45;&gt;player -->
+<!-- goal&#45;&gt;player -->
+<g id="edge10" class="edge">
+<title>goal:e&#45;&gt;player:w</title>
+<path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-5007.03C841.78,-5007.03 431.71,-3499.64 755.33,-3456.95"/>
+<polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="755.45,-3460.45 765.21,-3456.32 755,-3453.47 755.45,-3460.45"/>
+<text xml:space="preserve" text-anchor="middle" x="760.84" y="-3427.23" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">1</text>
+<text xml:space="preserve" text-anchor="middle" x="490.55" y="-4978.23" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">*</text>
 </g>
 <!-- goal&#45;&gt;player -->
 <!-- goal&#45;&gt;player -->
@@ -842,18 +851,9 @@
 <text xml:space="preserve" text-anchor="middle" x="760.84" y="-3427.23" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">1</text>
 <text xml:space="preserve" text-anchor="middle" x="490.55" y="-4615.83" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">*</text>
 </g>
-<!-- goal&#45;&gt;player -->
-<!-- goal&#45;&gt;player -->
+<!-- goal&#45;&gt;team -->
+<!-- goal&#45;&gt;team -->
 <g id="edge16" class="edge">
-<title>goal:e&#45;&gt;player:w</title>
-<path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-5007.03C841.78,-5007.03 431.71,-3499.64 755.33,-3456.95"/>
-<polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="755.45,-3460.45 765.21,-3456.32 755,-3453.47 755.45,-3460.45"/>
-<text xml:space="preserve" text-anchor="middle" x="760.84" y="-3427.23" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">1</text>
-<text xml:space="preserve" text-anchor="middle" x="490.55" y="-4978.23" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">*</text>
-</g>
-<!-- goal&#45;&gt;team -->
-<!-- goal&#45;&gt;team -->
-<g id="edge12" class="edge">
 <title>goal:e&#45;&gt;team:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-4584.23C750.68,-4584.23 449.94,-4974.57 646.23,-5135.63 754.77,-5224.68 1154.12,-5109.91 1276.55,-5178.63 1379.92,-5236.65 1319.14,-5392.15 1422.99,-5404.81"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.53,-5408.29 1432.72,-5405.37 1422.93,-5401.3 1422.53,-5408.29"/>
@@ -1068,7 +1068,7 @@
 </g>
 <!-- match&#45;&gt;referee -->
 <!-- match&#45;&gt;referee -->
-<g id="edge28" class="edge">
+<g id="edge30" class="edge">
 <title>match:e&#45;&gt;referee:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-5919.23C1371.37,-5919.23 1156.51,-6735.95 1312.55,-6888.63 1414.06,-6987.95 1811.9,-6929.8 1945.26,-6978.63 2004.71,-7000.4 2007.27,-7051.93 2061.35,-7059.65"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="2061.09,-7063.14 2071.31,-7060.32 2061.56,-7056.16 2061.09,-7063.14"/>
@@ -1137,7 +1137,7 @@
 </g>
 <!-- match&#45;&gt;season -->
 <!-- match&#45;&gt;season -->
-<g id="edge30" class="edge">
+<g id="edge32" class="edge">
 <title>match:e&#45;&gt;season:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-5798.43C1377.25,-5798.43 1215.42,-7754.01 1423.03,-7838.04"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.31,-7841.47 1432.79,-7839.96 1423.65,-7834.6 1422.31,-7841.47"/>
@@ -1146,21 +1146,21 @@
 </g>
 <!-- match&#45;&gt;team -->
 <!-- match&#45;&gt;team -->
-<g id="edge32" class="edge">
-<title>match:e&#45;&gt;team:w</title>
-<path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-6100.43C1481.8,-6100.43 1114.68,-5425.84 1423.04,-5406.07"/>
-<polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.82,-5409.58 1432.71,-5405.77 1422.61,-5402.59 1422.82,-5409.58"/>
-<text xml:space="preserve" text-anchor="middle" x="1428.35" y="-5376.83" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">1</text>
-<text xml:space="preserve" text-anchor="middle" x="1146.82" y="-6071.63" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">*</text>
-</g>
-<!-- match&#45;&gt;team -->
-<!-- match&#45;&gt;team -->
-<g id="edge34" class="edge">
+<g id="edge26" class="edge">
 <title>match:e&#45;&gt;team:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-6644.03C1430.44,-6644.03 1164.58,-5448.79 1422.88,-5406.76"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1423.03,-5410.26 1432.72,-5405.99 1422.48,-5403.29 1423.03,-5410.26"/>
 <text xml:space="preserve" text-anchor="middle" x="1428.35" y="-5376.83" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">1</text>
 <text xml:space="preserve" text-anchor="middle" x="1146.82" y="-6615.23" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">*</text>
+</g>
+<!-- match&#45;&gt;team -->
+<!-- match&#45;&gt;team -->
+<g id="edge28" class="edge">
+<title>match:e&#45;&gt;team:w</title>
+<path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-6100.43C1481.8,-6100.43 1114.68,-5425.84 1423.04,-5406.07"/>
+<polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.82,-5409.58 1432.71,-5405.77 1422.61,-5402.59 1422.82,-5409.58"/>
+<text xml:space="preserve" text-anchor="middle" x="1428.35" y="-5376.83" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">1</text>
+<text xml:space="preserve" text-anchor="middle" x="1146.82" y="-6071.63" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c">*</text>
 </g>
 <!-- venue -->
 <g id="venue" class="node">
@@ -1222,7 +1222,7 @@
 </g>
 <!-- match&#45;&gt;venue -->
 <!-- match&#45;&gt;venue -->
-<g id="edge26" class="edge">
+<g id="edge34" class="edge">
 <title>match:e&#45;&gt;venue:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-5617.23C1326.18,-5617.23 1170.1,-5874.23 1312.55,-5972.63 1428.45,-6052.68 1827.53,-5933.31 1945.26,-6010.63 2048.38,-6078.36 1955.42,-6253.81 2061.5,-6267.75"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="2061.11,-6271.23 2071.3,-6268.35 2061.54,-6264.24 2061.11,-6271.23"/>
@@ -1311,7 +1311,7 @@
 </g>
 <!-- match_event&#45;&gt;player -->
 <!-- match_event&#45;&gt;player -->
-<g id="edge40" class="edge">
+<g id="edge38" class="edge">
 <title>match_event:e&#45;&gt;player:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-3656.03C642.18,-3656.03 620.99,-3469.09 755.33,-3456.68"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="755.37,-3460.18 765.2,-3456.23 755.05,-3453.19 755.37,-3460.18"/>
@@ -1320,7 +1320,7 @@
 </g>
 <!-- match_event&#45;&gt;player -->
 <!-- match_event&#45;&gt;player -->
-<g id="edge42" class="edge">
+<g id="edge40" class="edge">
 <title>match_event:e&#45;&gt;player:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-3595.63C628.11,-3595.63 633.27,-3465.94 755.49,-3456.56"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="755.34,-3460.07 765.2,-3456.2 755.08,-3453.08 755.34,-3460.07"/>
@@ -1329,7 +1329,7 @@
 </g>
 <!-- match_event&#45;&gt;team -->
 <!-- match_event&#45;&gt;team -->
-<g id="edge38" class="edge">
+<g id="edge42" class="edge">
 <title>match_event:e&#45;&gt;team:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-3535.23C644.57,-3535.23 580.02,-3367.31 610.23,-3222.63 623.09,-3161.05 600.36,-2700.67 646.23,-2657.63 697.31,-2609.71 1225.6,-2609.57 1276.55,-2657.63 1303.22,-2682.79 1391.37,-5186.89 1432.27,-5392.27"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1428.89,-5393.23 1435.66,-5401.38 1435.45,-5390.78 1428.89,-5393.23"/>
@@ -1439,7 +1439,7 @@
 </g>
 <!-- match_lineup&#45;&gt;player -->
 <!-- match_lineup&#45;&gt;player -->
-<g id="edge48" class="edge">
+<g id="edge46" class="edge">
 <title>match_lineup:e&#45;&gt;player:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-1546.23C706.21,-1546.23 562.33,-3369.38 755.55,-3453.06"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="754.79,-3456.47 765.29,-3455.1 756.22,-3449.62 754.79,-3456.47"/>
@@ -1448,7 +1448,7 @@
 </g>
 <!-- match_lineup&#45;&gt;team -->
 <!-- match_lineup&#45;&gt;team -->
-<g id="edge46" class="edge">
+<g id="edge48" class="edge">
 <title>match_lineup:e&#45;&gt;team:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-1244.23C843.45,-1244.23 1032.17,-1017.74 1276.55,-1263.63 1314.21,-1301.52 1310.55,-3133.24 1312.55,-3186.63 1321.61,-3428.58 1195.39,-5329.25 1423.21,-5403.4"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.34,-5406.81 1432.76,-5404.92 1423.44,-5399.89 1422.34,-5406.81"/>
@@ -1577,7 +1577,7 @@
 </g>
 <!-- player&#45;&gt;country -->
 <!-- player&#45;&gt;country -->
-<g id="edge54" class="edge">
+<g id="edge56" class="edge">
 <title>player:e&#45;&gt;country:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-3274.83C2347.94,-3274.83 2255.2,-4412.64 2553.73,-5569.63 2612.14,-5796.03 2457.13,-6601.26 2675.07,-6634.19"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="2674.5,-6637.66 2684.73,-6634.9 2675.01,-6630.68 2674.5,-6637.66"/>
@@ -1586,7 +1586,7 @@
 </g>
 <!-- player&#45;&gt;team -->
 <!-- player&#45;&gt;team -->
-<g id="edge56" class="edge">
+<g id="edge54" class="edge">
 <title>player:e&#45;&gt;team:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-3758.03C1519.69,-3758.03 1077.66,-5362.47 1422.98,-5404.78"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.53,-5408.26 1432.72,-5405.36 1422.94,-5401.27 1422.53,-5408.26"/>
@@ -1864,7 +1864,7 @@
 </g>
 <!-- standing&#45;&gt;league -->
 <!-- standing&#45;&gt;league -->
-<g id="edge70" class="edge">
+<g id="edge68" class="edge">
 <title>standing:e&#45;&gt;league:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-8165.63C1233.17,-8165.63 1234.77,-8230.4 1312.55,-8249.63 1380.8,-8266.5 1889.69,-8292.7 1945.26,-8249.63 2111.47,-8120.8 1862.93,-7796.13 2051.73,-7780.98"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="2051.7,-7784.48 2061.56,-7780.6 2051.43,-7777.49 2051.7,-7784.48"/>
@@ -1873,7 +1873,7 @@
 </g>
 <!-- standing&#45;&gt;season -->
 <!-- standing&#45;&gt;season -->
-<g id="edge68" class="edge">
+<g id="edge70" class="edge">
 <title>standing:e&#45;&gt;season:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-7863.63C1274.82,-7863.63 1307.98,-7842.58 1422.83,-7840.93"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.73,-7844.43 1432.71,-7840.86 1422.68,-7837.43 1422.73,-7844.43"/>
@@ -1957,7 +1957,7 @@
 </g>
 <!-- team_manager&#45;&gt;manager -->
 <!-- team_manager&#45;&gt;manager -->
-<g id="edge80" class="edge">
+<g id="edge78" class="edge">
 <title>team_manager:e&#45;&gt;manager:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-9226.43C1277.26,-9226.43 1305.99,-9282.32 1422.93,-9286.57"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.65,-9290.07 1432.71,-9286.75 1422.77,-9283.07 1422.65,-9290.07"/>
@@ -1966,7 +1966,7 @@
 </g>
 <!-- team_manager&#45;&gt;team -->
 <!-- team_manager&#45;&gt;team -->
-<g id="edge78" class="edge">
+<g id="edge80" class="edge">
 <title>team_manager:e&#45;&gt;team:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M1153.05,-9105.63C1258.28,-9105.63 1247.41,-9004.74 1276.55,-8903.63 1321.07,-8749.18 1295.25,-6170.43 1312.55,-6010.63 1341.57,-5742.62 1169.12,-5417.61 1422.81,-5405.95"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.79,-5409.45 1432.71,-5405.73 1422.63,-5402.46 1422.79,-5409.45"/>
@@ -2037,7 +2037,7 @@
 </g>
 <!-- transfer&#45;&gt;player -->
 <!-- transfer&#45;&gt;player -->
-<g id="edge82" class="edge">
+<g id="edge84" class="edge">
 <title>transfer:e&#45;&gt;player:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-351.83C838.11,-351.83 435.22,-3368.74 755.48,-3454.18"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="754.87,-3457.63 765.23,-3455.45 755.77,-3450.69 754.87,-3457.63"/>
@@ -2046,7 +2046,7 @@
 </g>
 <!-- transfer&#45;&gt;team -->
 <!-- transfer&#45;&gt;team -->
-<g id="edge84" class="edge">
+<g id="edge82" class="edge">
 <title>transfer:e&#45;&gt;team:w</title>
 <path fill="none" stroke="#29235c" stroke-width="3" d="M496.77,-472.63C593.45,-472.63 1224.93,-776.89 1276.55,-858.63 1311.09,-913.31 1310.24,-3122 1312.55,-3186.63 1321.22,-3428.6 1195.37,-5329.25 1423.21,-5403.4"/>
 <polygon fill="#29235c" stroke="#29235c" stroke-width="3" points="1422.34,-5406.81 1432.76,-5404.92 1423.44,-5399.89 1422.34,-5406.81"/>

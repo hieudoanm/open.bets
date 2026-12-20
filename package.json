@@ -1,8 +1,8 @@
 {
-  "name": "@soccers/workspace",
+  "name": "@open-bets/workspace",
   "version": "0.0.1",
   "private": true,
-  "description": "Soccers - football/soccer historical data platform",
+  "description": "open.bets — open-source football sportsbook interface and odds explorer",
   "license": "MIT",
   "author": {
     "name": "hieudoanm",

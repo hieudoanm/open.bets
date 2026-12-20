@@ -646,7 +646,7 @@ async function fetchScoreboard(slug: string, dates: string): Promise<EspnEvent[]
   const url = `${API}/${slug}/scoreboard?dates=${dates}&limit=${PAGE_LIMIT}`;
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': 'soccers-import/1.0' } });
+      const res = await fetch(url, { headers: { 'User-Agent': 'open-bets-import/1.0' } });
       if (res.status === 429 || res.status >= 500) {
         await sleep(1000 * (attempt + 1));
         continue;
@@ -1010,7 +1010,7 @@ async function main() {
   for (let i = 0; i < toUpdate.length; i += UPD_CHUNK) {
     const slice = toUpdate.slice(i, i + UPD_CHUNK);
     await Promise.all(
-      slice.map((u) => db.orm.MatchTeamStat.where({ id: u.id }).update(u.data as never)),
+      slice.map((u) => db.orm.MatchTeamStat.where({ id: u.id }).updateFirst(u.data as never)),
     );
     updated += slice.length;
     if (updated % 5000 < UPD_CHUNK) console.log(`  updated ${updated}/${toUpdate.length}`);

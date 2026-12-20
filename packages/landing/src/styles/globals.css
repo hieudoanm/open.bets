@@ -18,35 +18,35 @@
 
 @plugin 'daisyui' {
   themes:
-    soccers-light --default,
-    soccers-dark;
+    openbets-light --default,
+    openbets-dark;
 }
 
 @plugin 'daisyui/theme' {
-  name: 'soccers-light';
+  name: 'openbets-light';
   default: true;
   prefersdark: false;
   color-scheme: 'light';
-  --color-base-100: oklch(1 0 0);
-  --color-base-200: oklch(0.97 0 0);
-  --color-base-300: oklch(0.92 0 0);
-  --color-base-content: oklch(0.15 0 0);
-  --color-primary: oklch(0.15 0 0);
-  --color-primary-content: oklch(0.98 0 0);
-  --color-secondary: oklch(0.4 0 0);
-  --color-secondary-content: oklch(0.98 0 0);
-  --color-accent: oklch(0.15 0 0);
-  --color-accent-content: oklch(0.98 0 0);
-  --color-neutral: oklch(0.4 0 0);
-  --color-neutral-content: oklch(0.98 0 0);
-  --color-info: oklch(0.45 0 0);
-  --color-info-content: oklch(0.98 0 0);
-  --color-success: oklch(0.5 0 0);
-  --color-success-content: oklch(0.98 0 0);
-  --color-warning: oklch(0.55 0 0);
-  --color-warning-content: oklch(0.98 0 0);
-  --color-error: oklch(0.55 0.18 25);
-  --color-error-content: oklch(0.98 0 0);
+  --color-base-100: #f7faf7;
+  --color-base-200: #e8f0ea;
+  --color-base-300: #cfddd3;
+  --color-base-content: #102019;
+  --color-primary: #007a48;
+  --color-primary-content: #f4fff8;
+  --color-secondary: #123d2a;
+  --color-secondary-content: #f4fff8;
+  --color-accent: #ffd23f;
+  --color-accent-content: #172018;
+  --color-neutral: #111f18;
+  --color-neutral-content: #f5fff8;
+  --color-info: #2563eb;
+  --color-info-content: #f8fbff;
+  --color-success: #159947;
+  --color-success-content: #f4fff8;
+  --color-warning: #eab308;
+  --color-warning-content: #171203;
+  --color-error: #dc2626;
+  --color-error-content: #fff7f7;
   --radius-selector: 9999px;
   --radius-field: 0.25rem;
   --radius-box: 0.5rem;
@@ -58,30 +58,30 @@
 }
 
 @plugin 'daisyui/theme' {
-  name: 'soccers-dark';
+  name: 'openbets-dark';
   default: false;
   prefersdark: true;
   color-scheme: 'dark';
-  --color-base-100: oklch(0.14 0 0);
-  --color-base-200: oklch(0.18 0 0);
-  --color-base-300: oklch(0.24 0 0);
-  --color-base-content: oklch(0.95 0 0);
-  --color-primary: oklch(0.95 0 0);
-  --color-primary-content: oklch(0.12 0 0);
-  --color-secondary: oklch(0.7 0 0);
-  --color-secondary-content: oklch(0.12 0 0);
-  --color-accent: oklch(0.95 0 0);
-  --color-accent-content: oklch(0.12 0 0);
-  --color-neutral: oklch(0.7 0 0);
-  --color-neutral-content: oklch(0.12 0 0);
-  --color-info: oklch(0.7 0 0);
-  --color-info-content: oklch(0.12 0 0);
-  --color-success: oklch(0.7 0 0);
-  --color-success-content: oklch(0.12 0 0);
-  --color-warning: oklch(0.75 0 0);
-  --color-warning-content: oklch(0.12 0 0);
-  --color-error: oklch(0.7 0.15 25);
-  --color-error-content: oklch(0.12 0 0);
+  --color-base-100: #07110c;
+  --color-base-200: #0b1b13;
+  --color-base-300: #153526;
+  --color-base-content: #edf7ef;
+  --color-primary: #31c46f;
+  --color-primary-content: #031009;
+  --color-secondary: #82b899;
+  --color-secondary-content: #07110c;
+  --color-accent: #ffd23f;
+  --color-accent-content: #172018;
+  --color-neutral: #0b1b13;
+  --color-neutral-content: #edf7ef;
+  --color-info: #60a5fa;
+  --color-info-content: #07111f;
+  --color-success: #35d07f;
+  --color-success-content: #031009;
+  --color-warning: #facc15;
+  --color-warning-content: #171203;
+  --color-error: #f87171;
+  --color-error-content: #1f0707;
   --radius-selector: 9999px;
   --radius-field: 0.25rem;
   --radius-box: 0.5rem;
@@ -93,12 +93,12 @@
 }
 
 /* theme toggle icons: moon shows in light mode, sun in dark mode */
-[data-theme='soccers-dark'] .theme-icon-moon,
-[data-theme='soccers-light'] .theme-icon-sun {
+[data-theme='openbets-dark'] .theme-icon-moon,
+[data-theme='openbets-light'] .theme-icon-sun {
   display: none;
 }
 
-[data-theme='soccers-dark'] .prose {
+[data-theme='openbets-dark'] .prose {
   --tw-prose-lead: #a8a29e;
   --tw-prose-counters: #a8a29e;
   --tw-prose-quotes: #a8a29e;

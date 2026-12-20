@@ -4,9 +4,9 @@ import path from 'node:path';
 export default defineConfig({
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, 'src'),
+      '@': path.resolve(import.meta.dirname, 'src'),
       'next/font/google': path.resolve(
-        __dirname,
+        import.meta.dirname,
         'vitest-mocks/next-font-google.ts'
       ),
     },

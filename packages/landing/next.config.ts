@@ -1,7 +1,7 @@
 import type { NextConfig } from 'next';
 
 const NODE_ENV = process.env.NODE_ENV ?? 'development';
-const BASE_PATH = NODE_ENV === 'production' ? '/soccers' : '';
+const BASE_PATH = NODE_ENV === 'production' ? '/open.bets' : '';
 
 const nextConfig: NextConfig = {
   turbopack: {
@@ -16,7 +16,7 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   reactStrictMode: true,
   poweredByHeader: false,
-  // GitHub Pages project site lives under /soccers/
+  // GitHub Pages project site lives under /open.bets/
   basePath: BASE_PATH,
   assetPrefix: BASE_PATH,
   env: {

@@ -14,10 +14,10 @@ describe('getPosts', () => {
 
   it('parses front matter', () => {
     const post = getPosts().find((p) => p.slug === 'welcome-to-soccers');
-    expect(post?.title).toBe('Welcome to soccers');
+    expect(post?.title).toBe('Welcome to open.bets');
     expect(post?.author).toBe('hieudoan');
     expect(post?.tags).toContain('intro');
-    expect(post?.content).toContain('# Welcome to soccers');
+    expect(post?.content).toContain('# Welcome to open.bets');
   });
 
   it('assigns posts to series by directory', () => {

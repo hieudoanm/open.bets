@@ -1,6 +1,6 @@
 # AGENTS.md
 
-- Technical reference for working in the Soccers repository.
+- Technical reference for working in the open.bets repository.
 - The [README](./README.md) explains what the project is; this file explains how
   to change it.
 - Package-level guidance lives in [`packages/data/AGENTS.md`](./packages/data/AGENTS.md).
@@ -9,7 +9,7 @@
 
 | Area       | Choice                                              |
 | ---------- | --------------------------------------------------- |
-| Runtime    | Node 26.13.1 (`.nvmrc`), pnpm 12.23.0               |
+| Runtime    | Node 26.15.1 (`.nvmrc`), pnpm 12.30.1               |
 | Monorepo   | pnpm workspaces + Turborepo                         |
 | Data layer | Prisma 8 (`@prisma/orm-sqlite`), SQLite             |
 | Scripts    | TypeScript run natively by Node (no transpile step) |
@@ -29,22 +29,23 @@ pnpm build            # turbo run build (contract emit + dbml/svg/png in data)
 pnpm format           # turbo run format (writes)
 
 # packages/data specifics (see packages/data/AGENTS.md)
-pnpm --filter @soccers/data contract:emit
-pnpm --filter @soccers/data dbml
-pnpm --filter @soccers/data import:football-data
-pnpm --filter @soccers/data import:statsbomb
-pnpm --filter @soccers/data export:csv
-pnpm --filter @soccers/data sizes
+pnpm --filter @open-bets/data contract:emit
+pnpm --filter @open-bets/data dbml
+pnpm --filter @open-bets/data import:football-data
+pnpm --filter @open-bets/data import:statsbomb
+pnpm --filter @open-bets/data export:csv
+pnpm --filter @open-bets/data sizes
+pnpm --filter @open-bets/landing data:premier-league
 ```
 
 ## Structure
 
-| Path                | Contents                                                                            |
-| ------------------- | ----------------------------------------------------------------------------------- |
-| `packages/data`     | Prisma 8 contract, SQLite db, importers, schema diagrams, CSV exports               |
-| `packages/landing`  | Next.js site: marketing home, blog, `/touraments` browser, `/fantasy` squad builder |
-| `assets/`           | Static assets (images, branding)                                                    |
-| `.github/workflows` | CI (install → typecheck → lint → test → build)                                      |
+| Path                | Contents                                                                                   |
+| ------------------- | ------------------------------------------------------------------------------------------ |
+| `packages/data`     | Prisma 8 contract, SQLite db, importers, schema diagrams, CSV exports                      |
+| `packages/landing`  | Next.js static sportsbook at `/`, plus archived blog, `/touraments`, and `/fantasy` routes |
+| `assets/`           | Static assets (images, branding)                                                           |
+| `.github/workflows` | CI (install → typecheck → lint → test → build)                                             |
 
 ## Conventions
 

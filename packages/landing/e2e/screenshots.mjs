@@ -1,8 +1,9 @@
 /**
  * E2E screenshot capture — renders the static export (out/) in headless
- * Chromium and saves one 16:9 PNG per page into ../screenshots/.
+ * Chromium and saves one numbered full-page PNG per primary app route into
+ * ../screenshots/.
  *
- * The production build lives under the `/soccers` basePath, so this script
+ * The production build lives under the `/open.bets` basePath, so this script
  * serves `out/` with that prefix stripped — same URLs GitHub Pages uses.
  *
  * Usage: pnpm e2e:screenshots   (run `pnpm build` first if out/ is stale)
@@ -40,11 +41,12 @@ if (!chromium) {
 const ROOT = fileURLToPath(new URL('..', import.meta.url)); // packages/landing/
 const OUT_DIR = join(ROOT, 'out');
 const SHOTS_DIR = join(ROOT, 'screenshots');
-const LIGHT_THEME = 'soccers-light';
-const BASE_PATH = '/soccers';
+const LIGHT_THEME = 'openbets-light';
+const BASE_PATH = '/open.bets';
 
 const PAGES = [
   { path: '/', name: 'home' },
+  { path: '/blog', name: 'blog' },
   { path: '/fantasy', name: 'fantasy' },
   { path: '/touraments', name: 'touraments' },
 ];
@@ -122,8 +124,8 @@ try {
       LIGHT_THEME
     );
     await page.waitForTimeout(400); // fonts/animations settle
-    const file = `${String(i).padStart(2, '0')}-${name}.png`;
-    await page.screenshot({ path: join(SHOTS_DIR, file) });
+    const file = `${String(i + 1).padStart(2, '0')}-${name}.png`;
+    await page.screenshot({ path: join(SHOTS_DIR, file), fullPage: true });
     console.log(`saved screenshots/${file} (${url})`);
   }
 

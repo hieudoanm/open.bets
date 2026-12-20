@@ -1,5 +1,5 @@
 ---
-title: 'Welcome to soccers'
+title: 'Welcome to open.bets'
 description: |
   'What this project is, where the data comes from, a tour of the
   database, and an index of every football report published here.'
@@ -9,15 +9,19 @@ order: 1
 tags: ['intro', 'football', 'data', 'sqlite', 'prisma']
 ---
 
-# Welcome to soccers
+# Welcome to open.bets
 
-**soccers** is a historical football/soccer data platform: one SQLite database
-holding roughly 300,000 matches, 11,000+ players, and event-level stats across
-60+ leagues and tournaments — from the 1958 World Cup to the current season.
+**open.bets** is an open-source football odds explorer and educational
+sportsbook interface. Its homepage uses current Premier League results and
+historical bookmaker prices from football-data.co.uk; it is not affiliated with
+bet365 and does not accept real-money wagers.
 
-This site is where the analysis happens. The data lives in
-[`packages/data`](https://github.com/hieudoanm/soccers/tree/master/packages/data);
-this landing page is the publication layer for the findings.
+The project also preserves the historical football/soccer data platform that
+powered this archive: one SQLite database holding roughly 300,000 matches,
+11,000+ players, and event-level stats across 60+ leagues and tournaments — from
+the 1958 World Cup to the current season. The data lives in
+[`packages/data`](https://github.com/hieudoanm/open.bets/tree/master/packages/data);
+this blog is the publication layer for the archived findings.
 
 ## Where the data comes from
 

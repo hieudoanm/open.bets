@@ -41,7 +41,7 @@ async function fetchJson<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(url, {
     ...init,
     signal: AbortSignal.timeout(90_000),
-    headers: { 'User-Agent': 'soccers-player-bios/1.0', ...(init?.headers ?? {}) },
+    headers: { 'User-Agent': 'open-bets-player-bios/1.0', ...(init?.headers ?? {}) },
   });
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
   return (await res.json()) as T;

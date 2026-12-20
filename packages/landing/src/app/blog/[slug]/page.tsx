@@ -147,7 +147,7 @@ const BlogPostPage = async ({ params }: BlogPostPageProps) => {
               Mars notebook
             </a>{' '}
             (<code className="text-xs">{post.notebook}</code>) run against the
-            soccers dataset.
+            open.bets dataset.
           </p>
         </aside>
       ) : null}

@@ -1,22 +1,22 @@
 {
-  "name": "@soccers/landing",
+  "name": "@open-bets/landing",
   "version": "0.0.1",
   "private": true,
-  "description": "soccers — a historical football/soccer data platform",
+  "description": "open.bets — open-source football sportsbook interface and odds explorer",
   "keywords": [
-    "soccers",
+    "open-bets",
+    "sportsbook",
     "football",
-    "soccer",
-    "data",
-    "sqlite"
+    "odds",
+    "premier-league"
   ],
-  "homepage": "https://hieudoanm.github.io/soccers",
+  "homepage": "https://hieudoanm.github.io/open.bets",
   "bugs": {
-    "url": "https://github.com/hieudoanm/soccers/issues"
+    "url": "https://github.com/hieudoanm/open.bets/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/hieudoanm/soccers.git"
+    "url": "git+ssh://git@github.com/hieudoanm/open.bets.git"
   },
   "license": "MIT",
   "author": {
@@ -41,7 +41,8 @@
     "start": "serve out -l 3000",
     "test:e2e": "pnpm build && playwright test",
     "test:e2e:ui": "playwright test --ui",
-    "e2e:screenshots": "node e2e/screenshots.mjs"
+    "e2e:screenshots": "node e2e/screenshots.mjs",
+    "data:premier-league": "node scripts/generate-premier-league-data.ts"
   },
   "dependencies": {
     "@tailwindcss/typography": "0.5.20",
@@ -80,5 +81,6 @@
     "typescript": "6.0.3",
     "typescript-eslint": "8.76.0",
     "vitest": "5.1.2"
-  }
+  },
+  "type": "module"
 }

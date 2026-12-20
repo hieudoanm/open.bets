@@ -1,6 +1,6 @@
 # AGENTS.md — assets/
 
-Branding asset pipeline for soccers. Read `README.md` for the layout; this file
+Branding asset pipeline for open.bets. Read `README.md` for the layout; this file
 holds the rules agents must not break.
 
 ## Rules

@@ -7,7 +7,7 @@ const PROPS = {
   primary: { label: 'Explore', href: '/blog/' },
   secondary: {
     label: 'GitHub',
-    href: 'https://github.com/hieudoanm/soccers',
+    href: 'https://github.com/hieudoanm/open.bets',
     external: true,
   },
   stats: [
@@ -36,7 +36,7 @@ describe('Hero', () => {
     const external = screen.getByRole('link', { name: 'GitHub' });
     expect(external).toHaveAttribute(
       'href',
-      'https://github.com/hieudoanm/soccers'
+      'https://github.com/hieudoanm/open.bets'
     );
     expect(external).toHaveAttribute('target', '_blank');
   });

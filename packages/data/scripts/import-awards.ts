@@ -23,7 +23,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const WIKI_DIR = resolve(ROOT, 'import', 'wiki');
 mkdirSync(WIKI_DIR, { recursive: true });
 
-const UA = 'soccers-awards-importer/1.0 (football data research; contact: local dev)';
+const UA = 'open-bets-awards-importer/1.0 (football data research; contact: local dev)';
 const dbPath = resolve(process.env['DATABASE_URL'] ?? './dev.db');
 const db = new DatabaseSync(dbPath);
 
