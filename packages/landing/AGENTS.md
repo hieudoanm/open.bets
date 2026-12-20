@@ -11,7 +11,8 @@ pnpm typecheck
 pnpm lint
 pnpm test
 pnpm build   # static export -> out/
-pnpm data:premier-league  # refresh Premier League JSON from football-data.co.uk
+pnpm data:premier-league    # refresh current-season Premier League JSON
+pnpm data:corner-analytics  # regenerate corner analytics JSON and blog posts
 ```
 
 <!-- BEGIN:nextjs-agent-rules -->

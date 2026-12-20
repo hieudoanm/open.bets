@@ -8,14 +8,7 @@ export type Series = {
   posts: Post[];
 };
 
-const SERIES_ORDER = [
-  'match-analysis',
-  'management',
-  'record-books',
-  'transfers',
-  'awards',
-  'best-xi',
-];
+const SERIES_ORDER = ['corner-analytics'];
 
 export const getSeries = (): Series[] => {
   const posts = getPosts();

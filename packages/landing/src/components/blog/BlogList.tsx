@@ -7,7 +7,7 @@ import type { Post } from '@/lib/blog';
 import { seriesTitle } from '@/lib/series-meta';
 
 const POSTS_PER_PAGE = 10;
-const PINNED_SLUG = 'welcome-to-soccers';
+const PINNED_SLUG = 'corner-safety-index';
 const MAX_CARD_TAGS = 4;
 
 type BlogListProps = Readonly<{ posts: Post[] }>;

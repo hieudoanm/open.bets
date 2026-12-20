@@ -9,20 +9,18 @@ const renderSeries = async (slug: string) =>
 
 describe('SeriesDetailPage', () => {
   it('generates static params for every series', () => {
-    const slugs = generateStaticParams().map((p) => p.slug);
-    expect(slugs).toContain('match-analysis');
-    expect(slugs).toContain('record-books');
+    expect(generateStaticParams().map((p) => p.slug)).toEqual([
+      'corner-analytics',
+    ]);
   });
 
   it('renders the series title, description and numbered posts', async () => {
-    await renderSeries('match-analysis');
+    await renderSeries('corner-analytics');
     expect(
-      screen.getByRole('heading', { name: 'Match Analysis' })
+      screen.getByRole('heading', { name: 'Corner Analytics' })
     ).toBeInTheDocument();
     expect(screen.getByText('#1')).toBeInTheDocument();
-    expect(
-      screen.getAllByRole('link', { name: /Read post/ }).length
-    ).toBeGreaterThan(0);
+    expect(screen.getAllByRole('link', { name: /Read post/ })).toHaveLength(3);
   });
 
   it('returns empty metadata for a missing series', async () => {

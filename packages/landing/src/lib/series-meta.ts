@@ -2,35 +2,10 @@ export const SERIES_META: Record<
   string,
   { title: string; description: string }
 > = {
-  'match-analysis': {
-    title: 'Match Analysis',
+  'corner-analytics': {
+    title: 'Corner Analytics',
     description:
-      'Data-driven answers to classic football questions: win streaks, dangerous leads, comebacks, draws, away form and fixture congestion.',
-  },
-  management: {
-    title: 'Management',
-    description:
-      'Do managerial changes actually work? Two Premier League studies on in-season appointments and debut seasons.',
-  },
-  'record-books': {
-    title: 'Record Books',
-    description:
-      'Best-of record books for leagues and tournaments — titles, records, unbeaten sides and top scorers.',
-  },
-  transfers: {
-    title: 'Transfers',
-    description:
-      'The transfer market in data: deadline-day timing, fee inflation, money-vs-output and the pipelines that move players and money between leagues.',
-  },
-  awards: {
-    title: 'Awards',
-    description:
-      'Football’s individual honours in data: Ballon d’Or, FIFA awards, Golden Shoe and the players who own the cabinets.',
-  },
-  'best-xi': {
-    title: 'Best XI',
-    description:
-      'Editorial XIs drawn from the dataset — best players by birth year, with each pick’s recorded stat slice.',
+      'A five-season Premier League corner study covering hit rates, Wilson confidence bounds, team profiles and a price-first betting methodology.',
   },
 };
 

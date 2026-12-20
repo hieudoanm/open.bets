@@ -1,72 +1,66 @@
 import { getPost, getPosts } from '@/lib/blog';
 import { getSeries, getSeriesBySlug, seriesReadingOrder } from '@/lib/series';
 
+const CORNER_SLUGS = [
+  'corner-safety-index',
+  'team-corner-profiles',
+  'corner-betting-methodology',
+];
+
 describe('getPosts', () => {
-  it('returns the markdown posts sorted by date, latest first', () => {
+  it('returns the corner analytics posts in reading order', () => {
     const posts = getPosts();
-    expect(posts.length).toBeGreaterThan(0);
-    const firstUndated = posts.findIndex((p) => !p.date);
-    const dated = firstUndated === -1 ? posts : posts.slice(0, firstUndated);
-    const times = dated.map((p) => p.date as string);
+    expect(posts.map((post) => post.slug)).toEqual(CORNER_SLUGS);
+    const times = posts.map((post) => post.date as string);
     expect(times).toEqual([...times].sort().reverse());
-    expect(posts.some((p) => p.slug === 'welcome-to-soccers')).toBe(true);
   });
 
   it('parses front matter', () => {
-    const post = getPosts().find((p) => p.slug === 'welcome-to-soccers');
-    expect(post?.title).toBe('Welcome to open.bets');
+    const post = getPosts().find((p) => p.slug === 'corner-safety-index');
+    expect(post?.title).toBe('Premier League corner safety index');
     expect(post?.author).toBe('hieudoan');
-    expect(post?.tags).toContain('intro');
-    expect(post?.content).toContain('# Welcome to open.bets');
+    expect(post?.tags).toContain('corners');
+    expect(post?.tags).toContain('premier-league');
+    expect(post?.content).toContain('# Premier League corner safety index');
   });
 
   it('assigns posts to series by directory', () => {
-    const post = getPosts().find((p) => p.slug === 'best-of-premier-league');
-    expect(post?.series).toBe('record-books');
-    const root = getPosts().find((p) => p.slug === 'welcome-to-soccers');
-    expect(root?.series).toBeUndefined();
+    for (const slug of CORNER_SLUGS) {
+      expect(getPost(slug)?.series).toBe('corner-analytics');
+    }
   });
 });
 
 describe('getSeries', () => {
-  it('groups posts into ordered series', () => {
+  it('groups posts into the corner analytics series', () => {
     const series = getSeries();
-    expect(series.map((s) => s.slug)).toEqual([
-      'match-analysis',
-      'management',
-      'record-books',
-      'transfers',
-      'awards',
-      'best-xi',
-    ]);
-    expect(series[2].posts.length).toBe(43);
-    expect(series[0].posts.length).toBe(24);
-    expect(series[3].posts.length).toBe(5);
-    expect(series[4].posts.length).toBe(154);
-    expect(series[5].posts.length).toBe(11);
-    expect(series.every((s) => s.posts.length > 0)).toBe(true);
+    expect(series.map((s) => s.slug)).toEqual(['corner-analytics']);
+    expect(series[0].title).toBe('Corner Analytics');
+    expect(series[0].posts).toHaveLength(3);
   });
 
-  it('resolves a series by slug and orders posts for reading', () => {
-    const series = getSeriesBySlug('match-analysis');
-    expect(series?.title).toBe('Match Analysis');
+  it('resolves the series by slug and orders posts for reading', () => {
+    const series = getSeriesBySlug('corner-analytics');
+    expect(series?.title).toBe('Corner Analytics');
     const ordered = series ? seriesReadingOrder(series.posts) : [];
-    const orders = ordered.map((p) => p.order ?? Number.MAX_SAFE_INTEGER);
-    expect(orders).toEqual([...orders].sort((a, b) => a - b));
+    expect(ordered.map((post) => post.slug)).toEqual(CORNER_SLUGS);
   });
 });
 
 describe('getPost', () => {
   it('finds a post by slug', () => {
-    const post = getPost('xg-luck');
-    expect(post?.title).toContain('xG luck index');
+    const post = getPost('corner-safety-index');
+    expect(post?.title).toBe('Premier League corner safety index');
+    expect(post?.description).toContain(
+      'five-season Premier League corner study'
+    );
   });
 
-  it('computes reading time and links the analysis notebook', () => {
-    const post = getPost('corners');
+  it('computes reading time without requiring a notebook', () => {
+    const post = getPost('corner-safety-index');
     expect(post?.wordCount).toBeGreaterThan(0);
     expect(post?.readingTime).toBeGreaterThanOrEqual(1);
-    expect(post?.notebook).toBe('mars/posts/match-analysis/corners.mars');
+    expect(post?.notebook).toBeUndefined();
   });
 
   it('rejects invalid slugs', () => {

@@ -6,15 +6,14 @@ import { siteName, siteUrl } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: `Series | ${siteName} Blog`,
-  description:
-    'Explore curated series on football match analysis, team management, and record books.',
+  description: 'Explore the open.bets Premier League corner analytics series.',
   alternates: {
     canonical: `${siteUrl}/blog/series`,
   },
   openGraph: {
     title: `Series | ${siteName} Blog`,
     description:
-      'Explore curated series on football match analysis, team management, and record books.',
+      'Explore the open.bets Premier League corner analytics series.',
     url: `${siteUrl}/blog/series`,
     siteName,
     type: 'website',

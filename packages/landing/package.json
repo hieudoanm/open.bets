@@ -2,7 +2,7 @@
   "name": "@open-bets/landing",
   "version": "0.0.1",
   "private": true,
-  "description": "open.bets — open-source football sportsbook interface and odds explorer",
+  "description": "open.bets \u2014 open-source football sportsbook interface and odds explorer",
   "keywords": [
     "open-bets",
     "sportsbook",
@@ -42,7 +42,8 @@
     "test:e2e": "pnpm build && playwright test",
     "test:e2e:ui": "playwright test --ui",
     "e2e:screenshots": "node e2e/screenshots.mjs",
-    "data:premier-league": "node scripts/generate-premier-league-data.ts"
+    "data:premier-league": "node scripts/generate-premier-league-data.ts",
+    "data:corner-analytics": "node scripts/generate-corner-analytics.ts"
   },
   "dependencies": {
     "@tailwindcss/typography": "0.5.20",

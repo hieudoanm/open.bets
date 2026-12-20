@@ -30,20 +30,22 @@ describe('BlogList', () => {
     expect(screen.getByText(/2 min read/)).toBeInTheDocument();
   });
 
-  it('pins the welcome post outside the paginated grid', () => {
+  it('pins the corner safety index outside the paginated grid', () => {
     render(
       <BlogList
         posts={[
           makePost('post-a', 2),
-          { ...makePost('welcome-to-soccers', 1), title: 'Welcome!' },
+          { ...makePost('corner-safety-index', 1), title: 'Corner safety!' },
         ]}
       />
     );
     expect(screen.getByText('Start here')).toBeInTheDocument();
-    const pinned = screen.getByRole('link', { name: /Welcome!/ });
-    expect(pinned).toHaveAttribute('href', '/blog/welcome-to-soccers');
+    const pinned = screen.getByRole('link', { name: /Corner safety!/ });
+    expect(pinned).toHaveAttribute('href', '/blog/corner-safety-index');
     // pinned post is not duplicated in the grid
-    expect(screen.getAllByRole('link', { name: /Welcome!/ })).toHaveLength(1);
+    expect(
+      screen.getAllByRole('link', { name: /Corner safety!/ })
+    ).toHaveLength(1);
   });
 
   it('filters posts by tag', async () => {
@@ -80,7 +82,7 @@ describe('BlogList', () => {
     render(
       <BlogList
         posts={[
-          { ...makePost('one', 1), series: 'match-analysis' },
+          { ...makePost('one', 1), series: 'corner-analytics' },
           { ...makePost('two', 2), series: 'transfers' },
         ]}
       />
@@ -88,7 +90,7 @@ describe('BlogList', () => {
 
     await user.selectOptions(
       screen.getByRole('combobox', { name: 'Filter by series' }),
-      'match-analysis'
+      'corner-analytics'
     );
     expect(screen.getByRole('link', { name: /Post one/ })).toBeInTheDocument();
     expect(

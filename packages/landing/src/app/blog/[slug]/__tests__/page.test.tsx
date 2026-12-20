@@ -8,26 +8,31 @@ const renderPost = async (slug: string) =>
 describe('BlogPostPage', () => {
   it('generates static params for all posts', () => {
     const slugs = generateStaticParams().map((p) => p.slug);
-    expect(slugs).toContain('welcome-to-soccers');
-    expect(slugs).toContain('home-advantage');
+    expect(slugs).toEqual([
+      'corner-safety-index',
+      'team-corner-profiles',
+      'corner-betting-methodology',
+    ]);
   });
 
   it('renders the post title, tags and content', async () => {
-    await renderPost('welcome-to-soccers');
+    await renderPost('corner-safety-index');
     expect(
-      screen.getAllByRole('heading', { name: 'Welcome to open.bets' }).length
+      screen.getAllByRole('heading', {
+        name: 'Premier League corner safety index',
+      }).length
     ).toBeGreaterThan(0);
-    expect(screen.getByText('intro')).toBeInTheDocument();
+    expect(screen.getByText('corners')).toBeInTheDocument();
     expect(screen.getByTestId('markdown')).toBeInTheDocument();
   });
 
   it('renders previous/next navigation', async () => {
     const posts = getPosts();
-    const index = posts.findIndex((p) => p.slug === 'home-advantage');
+    const index = posts.findIndex((p) => p.slug === 'team-corner-profiles');
     const previous = index > 0 ? posts[index - 1] : undefined;
     const next =
       index >= 0 && index < posts.length - 1 ? posts[index + 1] : undefined;
-    await renderPost('home-advantage');
+    await renderPost('team-corner-profiles');
     const hrefs = screen
       .getAllByRole('link')
       .map((link) => link.getAttribute('href'));

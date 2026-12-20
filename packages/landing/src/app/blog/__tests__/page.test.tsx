@@ -7,8 +7,8 @@ describe('BlogPage', () => {
     render(<BlogPage />);
     expect(screen.getByRole('heading', { name: 'Blog' })).toBeInTheDocument();
     expect(
-      screen.getByText(new RegExp(`${getPosts().length} posts`))
-    ).toBeInTheDocument();
+      screen.getAllByText(new RegExp(`${getPosts().length} posts`)).length
+    ).toBeGreaterThan(0);
   });
 
   it('lists posts', () => {
