@@ -13,7 +13,7 @@ open-bets-data = "open_bets_data.cli:main"
 dev = [
     "mypy>=2.5,<3",
     "pytest>=8.4,<10",
-    "ruff>=0.14,<0.15",
+    "ruff>=0.17,<0.18",
 ]
 
 [build-system]
