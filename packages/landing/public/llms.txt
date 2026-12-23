@@ -1,0 +1,15 @@
+# open.bets
+
+> An open-source football sportsbook interface and odds explorer — tournaments, fantasy and blog.
+
+- Site: https://hieudoanm.github.io/open.bets/
+- Source: https://github.com/hieudoanm/open.bets
+- License: MIT
+
+## Pages
+- [Home](https://hieudoanm.github.io/open.bets)
+- [Fantasy](https://hieudoanm.github.io/open.bets/fantasy/)
+- [Touraments](https://hieudoanm.github.io/open.bets/touraments/)
+- [Blog](https://hieudoanm.github.io/open.bets/blog/)
+- [Search](https://hieudoanm.github.io/open.bets/blog/search/)
+- [Series](https://hieudoanm.github.io/open.bets/blog/series/)
