@@ -221,8 +221,8 @@ importers:
         specifier: 11.13.0
         version: 11.13.0
       html2canvas-pro:
-        specifier: 2.6.9
-        version: 2.6.9
+        specifier: 2.7.0
+        version: 2.7.0
       next:
         specifier: 16.5.3
         version: 16.5.3(@babel/core@7.29.17(supports-color@7.2.0))(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2260,8 +2260,8 @@ packages:
   html-url-attributes@3.0.1:
     resolution: {integrity: sha512-ol6UPyBWqsrO6EJySPz2O7ZSr856WDrEzM5zMqp+FJJLGMW35cLYmmZnl0vztAZxRUoNZJFTCohfjuIJ8I4QBQ==}
 
-  html2canvas-pro@2.6.9:
-    resolution: {integrity: sha512-LL84pNW3YN/NMN4v/4i8T7oqXDPLog1Iq+syRWDV4LDNsSRbJR2APe9TQWPj6wbDGlkDFl1OPvyPziNRHK86WQ==}
+  html2canvas-pro@2.7.0:
+    resolution: {integrity: sha512-6ejyDcLNfSknev3g3zjnmcEWohjypaP9TOV8+JAmAAHzuIehOAwJQZH0RyPbWE1fIO49LHaJ4zajYL4O2x3RCg==}
 
   husky@9.1.7:
     resolution: {integrity: sha512-5gs5ytaNjBrh5Ow3zrvdUUY+0VxIuWVL4i9irt6friV+BqdCfmV11CQTWMiBYWHbXhco+J1kHfTOUkePhCDvMA==}
@@ -5697,7 +5697,7 @@ snapshots:
 
   html-url-attributes@3.0.1: {}
 
-  html2canvas-pro@2.6.9: {}
+  html2canvas-pro@2.7.0: {}
 
   husky@9.1.7: {}
 
