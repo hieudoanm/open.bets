@@ -43,7 +43,8 @@
     "test:e2e:ui": "playwright test --ui",
     "e2e:screenshots": "node e2e/screenshots.mjs",
     "data:premier-league": "node scripts/generate-premier-league-data.ts",
-    "data:corner-analytics": "node scripts/generate-corner-analytics.ts"
+    "data:corner-analytics": "node scripts/generate-corner-analytics.ts",
+    "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
     "@tailwindcss/typography": "0.5.20",
