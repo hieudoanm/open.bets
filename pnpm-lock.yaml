@@ -224,8 +224,8 @@ importers:
         specifier: 11.13.0
         version: 11.13.0
       html2canvas-pro:
-        specifier: 2.7.0
-        version: 2.7.0
+        specifier: 2.7.1
+        version: 2.7.1
       motion:
         specifier: 15.0.3
         version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2290,8 +2290,8 @@ packages:
   html-url-attributes@3.0.1:
     resolution: {integrity: sha512-ol6UPyBWqsrO6EJySPz2O7ZSr856WDrEzM5zMqp+FJJLGMW35cLYmmZnl0vztAZxRUoNZJFTCohfjuIJ8I4QBQ==}
 
-  html2canvas-pro@2.7.0:
-    resolution: {integrity: sha512-6ejyDcLNfSknev3g3zjnmcEWohjypaP9TOV8+JAmAAHzuIehOAwJQZH0RyPbWE1fIO49LHaJ4zajYL4O2x3RCg==}
+  html2canvas-pro@2.7.1:
+    resolution: {integrity: sha512-g9aKifFKlkBFgRSjq7cNgCjZVJTVBWDsqpulWRR3/2kmsatrGDqQUcoeP4Gw8lq7aFpuBhKg8DkBNJDwbvPfig==}
 
   husky@9.1.7:
     resolution: {integrity: sha512-5gs5ytaNjBrh5Ow3zrvdUUY+0VxIuWVL4i9irt6friV+BqdCfmV11CQTWMiBYWHbXhco+J1kHfTOUkePhCDvMA==}
@@ -5761,7 +5761,7 @@ snapshots:
 
   html-url-attributes@3.0.1: {}
 
-  html2canvas-pro@2.7.0: {}
+  html2canvas-pro@2.7.1: {}
 
   husky@9.1.7: {}
 
