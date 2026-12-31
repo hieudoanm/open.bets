@@ -8,6 +8,29 @@ import { repositoryUrl, siteName, siteUrl } from '@/lib/site';
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
+const JSON_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'open.bets',
+      url: 'https://hieudoanm.github.io/open.bets/',
+      description:
+        'An open-source football sportsbook interface and odds explorer.',
+    },
+    {
+      '@type': 'SoftwareApplication',
+      name: 'open.bets',
+      applicationCategory: 'DeveloperApplication',
+      operatingSystem: 'Any',
+      description:
+        'An open-source football sportsbook interface and odds explorer.',
+      url: 'https://hieudoanm.github.io/open.bets/',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    },
+  ],
+};
+
 export const metadata: Metadata = {
   title: 'open.bets',
   description:
@@ -91,6 +114,10 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => (
         name={siteName}
         tagline="Open-source demo · not affiliated with bet365 · no real-money wagering · data: football-data.co.uk"
         githubUrl={repositoryUrl}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
       />
     </body>
   </html>

@@ -1,0 +1,9 @@
+/* TEAM */
+Project: open.bets
+Site: https://hieudoanm.github.io/open.bets/
+Source: https://github.com/hieudoanm/open.bets
+
+/* SITE */
+Last update: 2026/02/24
+Language: English
+Doctype: HTML5
