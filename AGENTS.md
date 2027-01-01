@@ -3,7 +3,8 @@
 - Technical reference for working in the open.bets repository.
 - The [README](./README.md) explains what the project is; this file explains how
   to change it.
-- Package-level guidance lives in [`packages/data/AGENTS.md`](./packages/data/AGENTS.md).
+- Package-level guidance lives in
+  [`packages/data/AGENTS.md`](./packages/data/AGENTS.md).
 
 ## Stack
 
@@ -29,12 +30,12 @@ pnpm build            # turbo run build
 pnpm format           # turbo run format (writes)
 
 # packages/data specifics (see packages/data/AGENTS.md)
-pnpm --filter @open-bets/data ingest
-pnpm --filter @open-bets/data inspect
-pnpm --filter @open-bets/data test
+pnpm --filter @open.bets/data ingest
+pnpm --filter @open.bets/data inspect
+pnpm --filter @open.bets/data test
 
 # packages/landing data snapshot
-pnpm --filter @open-bets/landing data:premier-league
+pnpm --filter @open.bets/landing data:premier-league
 ```
 
 ## Structure

@@ -46,8 +46,8 @@ The repository has two Premier League data products:
    rows plus typed result, statistics, corner, xG and Bet365 odds columns.
 
    ```bash
-   pnpm --filter @open-bets/data ingest
-   pnpm --filter @open-bets/data inspect
+   pnpm --filter @open.bets/data ingest
+   pnpm --filter @open.bets/data inspect
    ```
 
 2. **Current-season static snapshot** — the app imports `E0.csv` for Premier
@@ -62,13 +62,13 @@ The repository has two Premier League data products:
    at the time it was generated. Refresh it with:
 
    ```bash
-   pnpm --filter @open-bets/landing data:premier-league
+   pnpm --filter @open.bets/landing data:premier-league
    ```
 
    Pass a season folder explicitly when needed:
 
    ```bash
-   pnpm --filter @open-bets/landing data:premier-league -- 2526
+   pnpm --filter @open.bets/landing data:premier-league -- 2526
    ```
 
 football-data.co.uk republishes results, statistics and bookmaker odds for
@@ -97,16 +97,16 @@ pnpm build
 Landing-package commands:
 
 ```bash
-pnpm --filter @open-bets/landing dev
-pnpm --filter @open-bets/landing data:premier-league
-pnpm --filter @open-bets/landing test
+pnpm --filter @open.bets/landing dev
+pnpm --filter @open.bets/landing data:premier-league
+pnpm --filter @open.bets/landing test
 ```
 
 Data-package commands:
 
 ```bash
-pnpm --filter @open-bets/data ingest   # rebuild the full 34-season SQLite output
-pnpm --filter @open-bets/data inspect  # print database coverage and table counts
+pnpm --filter @open.bets/data ingest   # rebuild the full 34-season SQLite output
+pnpm --filter @open.bets/data inspect  # print database coverage and table counts
 ```
 
 Further package detail lives in

@@ -1,10 +1,10 @@
 # 04 — Architecture
 
-- **`packages/landing`** (`@open-bets/landing`) — Next.js static-export site.
+- **`packages/landing`** (`@open.bets/landing`) — Next.js static-export site.
   `/` is the open.bets sportsbook; the blog, `/touraments` and `/fantasy` are
-  archived/experimental routes. A generation script discovers the Premier
-  League CSV from `football-data.co.uk/englandm.php` and writes compact JSON.
-- **`packages/data`** (`@open-bets/data`) — Python + uv ingestion package. It
+  archived/experimental routes. A generation script discovers the Premier League
+  CSV from `football-data.co.uk/englandm.php` and writes compact JSON.
+- **`packages/data`** (`@open.bets/data`) — Python + uv ingestion package. It
   discovers every Premier League `E0.csv` season, parses sparse legacy CSVs,
   normalizes stable match/statistics/odds fields, preserves raw rows, and
   atomically writes `out/premier-league.sqlite` using the Python standard
@@ -32,8 +32,8 @@ football-data.co.uk/englandm.php ──► packages/data Python ingester
 
 | Package            | Role                                                                    |
 | ------------------ | ----------------------------------------------------------------------- |
-| `packages/landing` | `@open-bets/landing` — static sportsbook, blog, tournaments and fantasy |
-| `packages/data`    | `@open-bets/data` — Python/uv Premier League SQLite pipeline            |
+| `packages/landing` | `@open.bets/landing` — static sportsbook, blog, tournaments and fantasy |
+| `packages/data`    | `@open.bets/data` — Python/uv Premier League SQLite pipeline            |
 
 ## Key decisions
 

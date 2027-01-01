@@ -9,10 +9,11 @@ See [`AGENTS.md`](../AGENTS.md) and `packages/data/AGENTS.md`.
   don't add a transpile step.
 - **Python data package:** use uv commands in `packages/data`; do not add Node
   dependencies to that package.
-- **Sportsbook refresh:** run `pnpm --filter @open-bets/landing
-data:premier-league` to rediscover the current CSV from
-  `football-data.co.uk/englandm.php` and regenerate the committed JSON.
-- **Historical database refresh:** run `pnpm --filter @open-bets/data ingest` to
+- **Sportsbook refresh:** run
+  `pnpm --filter @open.bets/landing data:premier-league` to rediscover the
+  current CSV from `football-data.co.uk/englandm.php` and regenerate the
+  committed JSON.
+- **Historical database refresh:** run `pnpm --filter @open.bets/data ingest` to
   download every linked Premier League season and atomically rebuild SQLite.
 - **Rollback:** Pages redeploys from `master`; data regenerates via scripts.
 
@@ -23,10 +24,10 @@ data:premier-league` to rediscover the current CSV from
 ```bash
 pnpm install
 pnpm typecheck && pnpm lint && pnpm test && pnpm build   # turbo gates
-pnpm --filter @open-bets/landing data:premier-league
-pnpm --filter @open-bets/data ingest
-pnpm --filter @open-bets/data inspect
-pnpm --filter @open-bets/data test
+pnpm --filter @open.bets/landing data:premier-league
+pnpm --filter @open.bets/data ingest
+pnpm --filter @open.bets/data inspect
+pnpm --filter @open.bets/data test
 ```
 
 ## Conventions
@@ -44,4 +45,4 @@ pnpm --filter @open-bets/data test
   `seasons`, `matches` and `raw_rows` in the generated SQLite file.
 - Ingestion coverage issues: use `--seasons 2627,2526` for a small reproducible
   slice before running the full ingest.
-- Site issues: `pnpm --filter @open-bets/landing dev` → `/open.bets`.
+- Site issues: `pnpm --filter @open.bets/landing dev` → `/open.bets`.

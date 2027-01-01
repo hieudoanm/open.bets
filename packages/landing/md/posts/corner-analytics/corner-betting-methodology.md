@@ -94,7 +94,7 @@ The generated dataset lives at `src/data/premier-league-corner-analytics.json`.
 Rebuild it with:
 
 ```bash
-pnpm --filter @open-bets/landing data:corner-analytics
+pnpm --filter @open.bets/landing data:corner-analytics
 ```
 
 The script downloads the source CSVs, recomputes every table, rewrites this
